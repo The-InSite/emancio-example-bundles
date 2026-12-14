@@ -1,0 +1,3940 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-14T03:10:12.514Z",
+  "business_type": null,
+  "business": {
+    "name": "The InSite",
+    "tagline": null,
+    "description": "We renovate. We don't reinvent. The web has changed. What about your site? Showing on Google isn't enough when customers ask AI. We move your real content onto a fast, structured site that AI and search actually read. Free for any business with a website. We check your site live, you confirm what we found, and a founder sends your homepage sneak peek by email.",
+    "hero_description": "We renovate. We don't reinvent. The web has changed. What about your site? Showing on Google isn't enough when customers ask AI. We move your real content onto a fast, structured site that AI and search actually read. Free for any business with a website. We check your site live, you confirm what we found, and a founder sends your homepage sneak peek by email.",
+    "star_rating": null
+  },
+  "location": {
+    "address": "",
+    "street": "",
+    "city": "",
+    "region": "",
+    "country": "",
+    "country_code": null,
+    "postal_code": null,
+    "lat": null,
+    "lng": null,
+    "neighborhood": null,
+    "nearby_attractions": []
+  },
+  "contact": {
+    "phone": null,
+    "phone_display": null,
+    "email": "info@theinsite.dev"
+  },
+  "booking": null,
+  "site": {
+    "base_url": "https://theinsite.dev",
+    "source_url": "https://theinsite.dev/"
+  },
+  "images": {
+    "logo": null,
+    "hero": null
+  },
+  "ui": {
+    "nav": {
+      "events": "Events",
+      "blog": "Blog",
+      "about": "About",
+      "faq": "FAQ",
+      "amenities": "Amenities",
+      "gallery": "Gallery",
+      "contact": "Contact",
+      "overview": "Overview",
+      "rooms": "Rooms",
+      "book": "Book",
+      "toggle": "Toggle navigation",
+      "search": "Search"
+    },
+    "hero": {
+      "explore_properties": "Explore our properties"
+    },
+    "amenities": {
+      "count": "{count} features"
+    },
+    "properties": {
+      "title": "Our properties",
+      "item_label_singular": "property",
+      "item_label_plural": "properties"
+    },
+    "contact": {
+      "eyebrow": "Contact",
+      "title": "Get in touch",
+      "address": "Address",
+      "phone": "Phone",
+      "email": "Email",
+      "find_us": "Find Us",
+      "view_map": "View on Google Maps"
+    },
+    "footer": {
+      "properties": "Properties",
+      "explore": "Explore",
+      "book_direct": "Book direct",
+      "rights_reserved": "All rights reserved."
+    },
+    "blog": {
+      "title": "Blog",
+      "read_more": "Read more",
+      "no_posts": "No posts yet. Check back soon.",
+      "article_singular": "article",
+      "article_plural": "articles",
+      "more_from_blog": "More from the blog"
+    },
+    "faq": {
+      "title": "FAQ",
+      "heading": "Frequently Asked Questions",
+      "answers_to_common_questions": "answers to common questions.",
+      "information_entries": "information entries."
+    },
+    "events": {
+      "title": "Events",
+      "view_event": "View event",
+      "more_events": "More events",
+      "no_upcoming": "No upcoming events at this time."
+    },
+    "about": {
+      "title": "About",
+      "properties": "Our Properties",
+      "find_us": "Find Us",
+      "contact": "Contact",
+      "book_direct": "Book Direct"
+    },
+    "rooms": {
+      "title": "Rooms",
+      "choose_from_suffix": "to choose from.",
+      "type_singular": "room type",
+      "type_plural": "room types",
+      "details": "Details",
+      "view_all": "View All Rooms",
+      "no_image": "No image",
+      "room_features": "Room Features",
+      "ready_to_book": "Ready to book?",
+      "guests_up_to": "Up to",
+      "guests_suffix": "guests",
+      "bed_suffix": "bed"
+    },
+    "search": {
+      "placeholder": "Search",
+      "button": "Search",
+      "title": "Search",
+      "heading": "What are you looking for?",
+      "hint": "Rooms, properties, posts, events and common questions.",
+      "no_results": "No results for",
+      "prompt": "Type to search.",
+      "results_one": "result",
+      "results_many": "results",
+      "all": "All",
+      "kind_page": "Page",
+      "kind_property": "Property",
+      "kind_room": "Room",
+      "kind_post": "Post",
+      "kind_event": "Event",
+      "kind_faq": "FAQ"
+    },
+    "gallery": {
+      "title": "Gallery",
+      "close": "Close",
+      "close_gallery": "Close gallery",
+      "inside": "Inside {business}",
+      "previous": "Previous",
+      "next": "Next",
+      "open_photo": "Open photo {index} of {total}",
+      "gallery_label": "{business} gallery"
+    },
+    "a11y": {
+      "main_navigation": "Main navigation",
+      "footer_navigation": "Footer navigation",
+      "breadcrumb": "Breadcrumb",
+      "home": "Home",
+      "language_switcher": "Language switcher"
+    }
+  },
+  "navigation": {
+    "primary": [
+      {
+        "label": "The InSite",
+        "route": "/",
+        "external": false
+      },
+      {
+        "label": "Plans",
+        "route": "/pricing/",
+        "external": false
+      },
+      {
+        "label": "Partners",
+        "route": "/partners/",
+        "external": false
+      }
+    ],
+    "footer": [
+      {
+        "label": null,
+        "entries": [
+          {
+            "label": "Plans",
+            "route": "/pricing/",
+            "external": false
+          },
+          {
+            "label": "Partners",
+            "route": "/partners/",
+            "external": false
+          },
+          {
+            "label": "Terms",
+            "route": "/terms/",
+            "external": false
+          },
+          {
+            "label": "Privacy",
+            "route": "/privacy/",
+            "external": false
+          },
+          {
+            "label": "Our crawler",
+            "route": "/crawler/",
+            "external": false
+          }
+        ]
+      }
+    ]
+  },
+  "properties": [],
+  "rooms": [],
+  "amenities": [],
+  "gallery": [],
+  "faq": [],
+  "faq_pages": [],
+  "blog_posts": [],
+  "events": [],
+  "sections": [
+    {
+      "category": "action_section",
+      "section_id": "section:ef4b41def88fd23b",
+      "page_slug": "__home__",
+      "property_slug": null,
+      "headings": [
+        "The web has changed. What about your site?"
+      ],
+      "texts": [
+        "We renovate. We don't reinvent. The web has changed. What about your site? Showing on Google isn't enough when customers ask AI. We move your real content onto a fast, structured site that AI and search actually read. Free for any business with a website. We check your site live, you confirm what we found, and a founder sends your homepage sneak peek by email."
+      ],
+      "blocks": [
+        {
+          "headings": [],
+          "texts": [
+            "We renovate. We don't reinvent."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "The web has changed. What about your site?"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Showing on Google isn't enough when customers ask AI. We move your real content onto a fast, structured site that AI and search actually read."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Free for any business with a website. We check your site live, you confirm what we found, and a founder sends your homepage sneak peek by email."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        }
+      ],
+      "items": [],
+      "images": [],
+      "actions": [],
+      "rating": "high",
+      "dropped_controls": [
+        "Get my free sneak peek"
+      ]
+    },
+    {
+      "category": "text_section",
+      "section_id": "section:a1779f1605ec3ebe",
+      "page_slug": "__home__",
+      "property_slug": null,
+      "headings": [
+        "Same content. Better foundation.",
+        "Ready to be found by AI & search",
+        "Nothing to patch or break",
+        "Your real words, never AI-invented",
+        "Yours to edit, yours to leave with"
+      ],
+      "texts": [
+        "What you get Same content. Better foundation. One renovation, and a site that stays fast, legible, and yours—without plugins, server maintenance, or vendor lock-in. 01 · DISCOVERY Ready to be found by AI & search Clean HTML structure, llms.txt, sitemaps, and JSON-LD structured data so search engines and AI assistants can actually read your business. 02 · SECURITY Nothing to patch or break Static site security built in from day one—no plugins to update, no databases to expose, and no servers to break into. 03 · INTEGRITY Your real words, never AI-invented We move your actual copy and photos intact. Anything we leave out—like placeholder text or duplicate titles—is listed for you with the reason. 04 · OWNERSHIP Yours to edit, yours to leave with A simple editor to update pages yourself. Host with us on a flat monthly plan, or take your HTML and SiteContent JSON anytime."
+      ],
+      "blocks": [
+        {
+          "headings": [],
+          "texts": [
+            "What you get"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "Same content. Better foundation."
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "One renovation, and a site that stays fast, legible, and yours—without plugins, server maintenance, or vendor lock-in."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "Ready to be found by AI & search",
+            "Nothing to patch or break",
+            "Your real words, never AI-invented",
+            "Yours to edit, yours to leave with"
+          ],
+          "texts": [
+            "Clean HTML structure, llms.txt, sitemaps, and JSON-LD structured data so search engines and AI assistants can actually read your business.",
+            "Static site security built in from day one—no plugins to update, no databases to expose, and no servers to break into.",
+            "We move your actual copy and photos intact. Anything we leave out—like placeholder text or duplicate titles—is listed for you with the reason.",
+            "A simple editor to update pages yourself. Host with us on a flat monthly plan, or take your HTML and SiteContent JSON anytime."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        }
+      ],
+      "items": [],
+      "images": [],
+      "actions": [],
+      "rating": "high"
+    },
+    {
+      "category": "action_section",
+      "section_id": "section:5a82c968942eda03",
+      "page_slug": "__home__",
+      "property_slug": null,
+      "headings": [
+        "Three steps from your old site to a live one",
+        "Free sneak peek",
+        "Move intact",
+        "Edit & own"
+      ],
+      "texts": [
+        "How it works Three steps from your old site to a live one Your current site stays untouched and online until you've reviewed the new one and given the go-ahead. Step 01 Free sneak peek Enter your URL, confirm what we found, and receive a founder-checked homepage sneak peek by private link. Free ($0 upfront), and if your site can't be extracted you pay nothing. Step 02 Move intact Choose a plan and we rebuild every page, word, and photo on a fast, plugin-free site, along with a report of anything left out. Only want step 1? Use Emancio ($149) to pack your content yourself. Step 03 Edit & own Make updates in a simple editor (or on Thrive, send us the change). Host with us, or export your HTML and SiteContent JSON anytime."
+      ],
+      "blocks": [
+        {
+          "headings": [],
+          "texts": [
+            "How it works"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "Three steps from your old site to a live one"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Your current site stays untouched and online until you've reviewed the new one and given the go-ahead."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "Free sneak peek",
+            "Move intact",
+            "Edit & own"
+          ],
+          "texts": [
+            "Enter your URL, confirm what we found, and receive a founder-checked homepage sneak peek by private link. Free ($0 upfront), and if your site can't be extracted you pay nothing.",
+            "Choose a plan and we rebuild every page, word, and photo on a fast, plugin-free site, along with a report of anything left out.",
+            "Make updates in a simple editor (or on Thrive, send us the change). Host with us, or export your HTML and SiteContent JSON anytime."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        }
+      ],
+      "items": [],
+      "images": [],
+      "actions": [
+        {
+          "type": "link",
+          "label": "Emancio",
+          "href": "https://emanc.io/",
+          "target": "_blank",
+          "rel": "noopener",
+          "ref": null,
+          "external": true,
+          "unresolved": false
+        },
+        {
+          "type": "link",
+          "label": "Thrive",
+          "target": null,
+          "rel": null,
+          "ref": {
+            "type": "content_page",
+            "slug": "pricing"
+          },
+          "external": false,
+          "unresolved": false,
+          "source_href": "https://theinsite.dev/pricing"
+        }
+      ],
+      "rating": "high"
+    },
+    {
+      "category": "action_section",
+      "section_id": "section:c05e8bf3017974cf",
+      "page_slug": "__home__",
+      "property_slug": null,
+      "headings": [
+        "Open to any business with a website",
+        "Direct bookings without the middleman"
+      ],
+      "texts": [
+        "Who it's for Open to any business with a website Hotels, clinics, law offices, shops, studios, and restaurants. If your site has real content worth keeping—even if it looks its age, runs slowly on phones, or is trapped on a builder you can't easily leave—we can renovate it. Send us your address and see for yourself: the homepage sneak peek is free, with zero obligation. No website yet? Write to us and we will build one from your photos and texts. Hospitality spotlight Direct bookings without the middleman We started with hotels, guest houses, spas, and restaurants—where slow sites and high OTA commissions hit hardest. Keep your booking link front and center, on a flat monthly price. Zero commission from us. See plans ($30 / $90 / from $550) →"
+      ],
+      "blocks": [
+        {
+          "headings": [],
+          "texts": [
+            "Who it's for"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "Open to any business with a website"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "Direct bookings without the middleman"
+          ],
+          "texts": [
+            "Hotels, clinics, law offices, shops, studios, and restaurants. If your site has real content worth keeping—even if it looks its age, runs slowly on phones, or is trapped on a builder you can't easily leave—we can renovate it.",
+            "Send us your address and see for yourself: the homepage sneak peek is free, with zero obligation.",
+            "No website yet? Write to us and we will build one from your photos and texts.",
+            "We started with hotels, guest houses, spas, and restaurants—where slow sites and high OTA commissions hit hardest. Keep your booking link front and center, on a flat monthly price. Zero commission from us."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        }
+      ],
+      "items": [],
+      "images": [],
+      "actions": [
+        {
+          "type": "link",
+          "label": "Write to us",
+          "href": "mailto:info@theinsite.dev?subject=A%20site%20without%20a%20website",
+          "target": null,
+          "rel": null,
+          "ref": null,
+          "external": true,
+          "unresolved": false
+        },
+        {
+          "type": "link",
+          "label": "See plans ($30 / $90 / from $550) →",
+          "target": null,
+          "rel": null,
+          "ref": {
+            "type": "content_page",
+            "slug": "pricing"
+          },
+          "external": false,
+          "unresolved": false,
+          "source_href": "https://theinsite.dev/pricing"
+        }
+      ],
+      "rating": "high"
+    },
+    {
+      "category": "text_section",
+      "section_id": "section:645188d2031f658e",
+      "page_slug": "__home__",
+      "property_slug": null,
+      "headings": [
+        "Who's behind it",
+        "Lior Yardeni",
+        "Pavel Zagalsky"
+      ],
+      "texts": [
+        "The founders Who's behind it The InSite is built and run by its two founders. You talk to us, not a call centre. LY Lior Yardeni Co-founder, CEO & Solutions Former LSEG NLP platform engineer who packaged language systems for production. Now she architects how The InSite extracts and structures websites—so search engines and AI assistants can read them. PZ Pavel Zagalsky Co-founder, Security & Technology Industry veteran who spent years scaling and hardening infrastructure at Wix, Palo Alto Networks, Via, and Intel. Runs the systems every site lives on, and keeps them fast, safe, and up."
+      ],
+      "blocks": [
+        {
+          "headings": [],
+          "texts": [
+            "The founders"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "Who's behind it"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "The InSite is built and run by its two founders. You talk to us, not a call centre."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "Lior Yardeni",
+            "Pavel Zagalsky"
+          ],
+          "texts": [
+            "Former LSEG NLP platform engineer who packaged language systems for production. Now she architects how The InSite extracts and structures websites—so search engines and AI assistants can read them.",
+            "Industry veteran who spent years scaling and hardening infrastructure at Wix, Palo Alto Networks, Via, and Intel. Runs the systems every site lives on, and keeps them fast, safe, and up."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        }
+      ],
+      "items": [],
+      "images": [],
+      "actions": [],
+      "rating": "high"
+    },
+    {
+      "category": "text_section",
+      "section_id": "section:8897a5ada90e2670",
+      "page_slug": "__home__",
+      "property_slug": null,
+      "headings": [
+        "Common questions"
+      ],
+      "texts": [
+        "Questions Common questions What happens if my site cannot be extracted or renovated? Your current site stays untouched, you pay $0, and we let you know why. The homepage sneak peek is free with zero obligation. Do you need my website login or CMS access? No. We read your publicly accessible pages the way any visitor's browser does, without needing logins or admin passwords. Do you use AI to rewrite my copy? No. Your real words and photos move intact. Anything left out, such as placeholder text or duplicate titles, is listed in a report with the reason. What does it cost, and am I locked in? Flat monthly plans start at $30/month for Start, $90/month for Grow, and from $550 for Thrive, with zero commission on bookings. You can export your HTML and SiteContent JSON anytime."
+      ],
+      "blocks": [
+        {
+          "headings": [],
+          "texts": [
+            "Questions"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "Common questions"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "What happens if my site cannot be extracted or renovated?"
+          ],
+          "texts": [
+            "Your current site stays untouched, you pay $0, and we let you know why. The homepage sneak peek is free with zero obligation."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "Do you need my website login or CMS access?"
+          ],
+          "texts": [
+            "No. We read your publicly accessible pages the way any visitor's browser does, without needing logins or admin passwords."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "Do you use AI to rewrite my copy?"
+          ],
+          "texts": [
+            "No. Your real words and photos move intact. Anything left out, such as placeholder text or duplicate titles, is listed in a report with the reason."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "What does it cost, and am I locked in?"
+          ],
+          "texts": [
+            "Flat monthly plans start at $30/month for Start, $90/month for Grow, and from $550 for Thrive, with zero commission on bookings. You can export your HTML and SiteContent JSON anytime."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        }
+      ],
+      "items": [],
+      "images": [],
+      "actions": [],
+      "rating": "high"
+    },
+    {
+      "category": "action_section",
+      "section_id": "section:aa7a9ba2c3411212",
+      "page_slug": "__home__",
+      "property_slug": null,
+      "headings": [
+        "See your own site, renovated."
+      ],
+      "texts": [
+        "Get started See your own site, renovated. Give us your website's address. We send you a sneak peek of your homepage, rebuilt from its own content. Free, and you pay only if you like it. Sales lior@theinsite.dev Support support@theinsite.dev Anything else info@theinsite.dev Getting our news and want it to stop? Unsubscribe Want our crawler to stay off your site? Opt out"
+      ],
+      "blocks": [
+        {
+          "headings": [],
+          "texts": [
+            "Get started"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "See your own site, renovated."
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Give us your website's address. We send you a sneak peek of your homepage, rebuilt from its own content. Free, and you pay only if you like it."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Sales lior@theinsite.dev Support support@theinsite.dev Anything else info@theinsite.dev"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Getting our news and want it to stop? Unsubscribe Want our crawler to stay off your site? Opt out"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        }
+      ],
+      "items": [],
+      "images": [],
+      "actions": [
+        {
+          "type": "button",
+          "label": "Ask a question",
+          "href": "mailto:info@theinsite.dev",
+          "target": null,
+          "rel": null,
+          "ref": null,
+          "external": true,
+          "unresolved": false
+        },
+        {
+          "type": "link",
+          "label": "Ask a question",
+          "href": "mailto:info@theinsite.dev",
+          "target": null,
+          "rel": null,
+          "ref": null,
+          "external": true,
+          "unresolved": false
+        },
+        {
+          "type": "link",
+          "label": "lior@theinsite.dev",
+          "href": "mailto:lior@theinsite.dev",
+          "target": null,
+          "rel": null,
+          "ref": null,
+          "external": true,
+          "unresolved": false
+        },
+        {
+          "type": "link",
+          "label": "support@theinsite.dev",
+          "href": "mailto:support@theinsite.dev",
+          "target": null,
+          "rel": null,
+          "ref": null,
+          "external": true,
+          "unresolved": false
+        },
+        {
+          "type": "link",
+          "label": "info@theinsite.dev",
+          "href": "mailto:info@theinsite.dev",
+          "target": null,
+          "rel": null,
+          "ref": null,
+          "external": true,
+          "unresolved": false
+        },
+        {
+          "type": "link",
+          "label": "Unsubscribe",
+          "href": "mailto:crawler@theinsite.dev?subject=Unsubscribe",
+          "target": null,
+          "rel": null,
+          "ref": null,
+          "external": true,
+          "unresolved": false
+        },
+        {
+          "type": "link",
+          "label": "Opt out",
+          "target": null,
+          "rel": null,
+          "ref": {
+            "type": "content_page",
+            "slug": "crawler"
+          },
+          "external": false,
+          "unresolved": false,
+          "source_href": "https://theinsite.dev/crawler#crawler-opt-out-form"
+        }
+      ],
+      "rating": "high",
+      "dropped_controls": [
+        "Get my free sneak peek"
+      ]
+    },
+    {
+      "category": "feature_section",
+      "section_id": "section:71b33e7fdb5ffca5",
+      "page_slug": "__home__",
+      "property_slug": null,
+      "headings": [
+        "Your business"
+      ],
+      "texts": [
+        "Step 1 of 3 Your business Everything else we read from your site. Your website Business name Type of business Country Where the business is No website yet? Write to us and we will build one from your photos and texts."
+      ],
+      "blocks": [
+        {
+          "headings": [
+            "Your business"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Everything else we read from your site."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Your website"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Business name"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Type of business"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Country Where the business is"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "No website yet? Write to us and we will build one from your photos and texts."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        }
+      ],
+      "items": [],
+      "images": [],
+      "actions": [
+        {
+          "type": "link",
+          "label": "Write to us",
+          "href": "mailto:info@theinsite.dev?subject=A%20site%20without%20a%20website",
+          "target": null,
+          "rel": null,
+          "ref": null,
+          "external": true,
+          "unresolved": false
+        }
+      ],
+      "rating": "high",
+      "dropped_controls": [
+        "AccommodationHotel, guest house, cabin, apartments",
+        "SpaDay spa, wellness, treatments",
+        "RestaurantRestaurant, café, bar",
+        "Any other businessShops, clinics, offices, studios"
+      ]
+    },
+    {
+      "category": "feature_section",
+      "section_id": "section:e8a0d781b786c1e7",
+      "page_slug": "__home__",
+      "property_slug": null,
+      "headings": [
+        "The look"
+      ],
+      "texts": [
+        "Step 2 of 3 The look Your content stays exactly as it is. Choose the colours the sneak peek starts from."
+      ],
+      "blocks": [
+        {
+          "headings": [
+            "The look"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Your content stays exactly as it is. Choose the colours the sneak peek starts from."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        }
+      ],
+      "items": [],
+      "images": [],
+      "actions": [],
+      "rating": "high"
+    },
+    {
+      "category": "feature_section",
+      "section_id": "section:6d89ee204c873332",
+      "page_slug": "__home__",
+      "property_slug": null,
+      "headings": [
+        "Where we send your sneak peek"
+      ],
+      "texts": [
+        "Step 3 of 3 Where we send your sneak peek Your sneak peek is private: only people with the link can see it. Your name Email for your link WhatsApp (optional) Only for questions about this request. Never added to a list. You are Choose one The owner A manager Its agency or developer Someone else Anything we should know? (optional) I own or manage this business, or have its permission to ask. I accept the terms and the privacy notice. Send me occasional news from The InSite (optional). Leave this empty"
+      ],
+      "blocks": [
+        {
+          "headings": [
+            "Where we send your sneak peek"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Your sneak peek is private: only people with the link can see it."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Your name"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Email for your link"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "WhatsApp (optional) Only for questions about this request. Never added to a list."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "You are Choose one The owner A manager Its agency or developer Someone else"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Anything we should know? (optional)"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Leave this empty"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        }
+      ],
+      "items": [],
+      "images": [],
+      "actions": [],
+      "rating": "high"
+    },
+    {
+      "category": "action_section",
+      "section_id": "section:0cfe16427d19a39a",
+      "page_slug": "crawler",
+      "property_slug": null,
+      "headings": [
+        "Who runs it",
+        "Why it visits",
+        "What it collects",
+        "How it behaves",
+        "How to block it",
+        "How to opt out for good",
+        "Questions or a problem",
+        "The InSite — Crawler"
+      ],
+      "texts": [
+        "If you found StaticStudio in your server logs, this page explains who we are, what our crawler does on your site, and how to stop it. Who runs it The crawler is run by The InSite (theinsite.dev). It identifies itself on every request with this User-Agent: StaticStudio/1.0 (+https://theinsite.dev/crawler) Its product token, the name to use in robots.txt, is StaticStudio. Why it visits We rebuild existing websites as fast, static sites. To do that, the crawler copies a site's public pages and pictures so the new site can carry over the owner's own content. It visits a site when: the site's owner, or a web agency working for them, asked us to rebuild it or to prepare a preview of the new version; we are testing that the crawler reads a particular kind of site correctly, on a small number of sites, at the slowest pace described below. We do not sell or share what we collect, and we do not use it to train AI models. What it collects Public pages, as any visitor's browser would receive them. The pictures and documents (such as PDF menus or brochures) those pages show or link to. It does not log in, fill in or submit forms, run your pages' scripts, or visit anything behind a password. Each file it downloads is checked, and anything that is not a plain picture or document is discarded. How it behaves It reads your robots.txt before its first request to your site, and never requests a URL that robots.txt disallows for StaticStudio (or, if no group names it, for *). It honours Crawl-delay. It waits at least one second between page requests to the same host. Pictures are fetched in small groups of ten, with a pause after each group. It slows down when your server answers 429 or 503, and waits as long as a Retry-After header asks. Each visit stops after a fixed number of pages; it does not keep crawling your site on a schedule. It follows links only within the part of the site it was asked to copy. A picture on those pages may be served from another host, such as an image service; that host's robots.txt is read and honoured too. How to block it Add these lines to your robots.txt. The crawler reads them before its next request and stops: User-agent: StaticStudio Disallow: / To keep it out of only part of your site, disallow just that path, for example Disallow: /private/. How to opt out for good Submit your domain below to add it to our opt-out list right away. The crawler checks the list before every visit and every request. A domain on the list (including its subdomains) is never fetched again, whatever its robots.txt says, until you ask us to remove it. Prefer email? Write to crawler@theinsite.dev with your site's address. Questions or a problem If the crawler caused trouble on your site, or you have a question about it, write to us. Please include your site's address and, if you can, the time and the IP address from your logs. The InSite — Crawler Email: crawler@theinsite.dev Website: theinsite.dev"
+      ],
+      "blocks": [
+        {
+          "headings": [],
+          "texts": [
+            "If you found StaticStudio in your server logs, this page explains who we are, what our crawler does on your site, and how to stop it."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "Who runs it"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "The crawler is run by The InSite (theinsite.dev). It identifies itself on every request with this User-Agent:"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "StaticStudio/1.0 (+https://theinsite.dev/crawler)"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Its product token, the name to use in robots.txt, is StaticStudio."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "Why it visits"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "We rebuild existing websites as fast, static sites. To do that, the crawler copies a site's public pages and pictures so the new site can carry over the owner's own content. It visits a site when:"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "the site's owner, or a web agency working for them, asked us to rebuild it or to prepare a preview of the new version; we are testing that the crawler reads a particular kind of site correctly, on a small number of sites, at the slowest pace described below."
+          ],
+          "items": [
+            {
+              "label": null,
+              "value": "the site's owner, or a web agency working for them, asked us to rebuild it or to prepare a preview of the new version;"
+            },
+            {
+              "label": null,
+              "value": "we are testing that the crawler reads a particular kind of site correctly, on a small number of sites, at the slowest pace described below."
+            }
+          ],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "We do not sell or share what we collect, and we do not use it to train AI models."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "What it collects"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Public pages, as any visitor's browser would receive them. The pictures and documents (such as PDF menus or brochures) those pages show or link to."
+          ],
+          "items": [
+            {
+              "label": null,
+              "value": "Public pages, as any visitor's browser would receive them."
+            },
+            {
+              "label": null,
+              "value": "The pictures and documents (such as PDF menus or brochures) those pages show or link to."
+            }
+          ],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "It does not log in, fill in or submit forms, run your pages' scripts, or visit anything behind a password. Each file it downloads is checked, and anything that is not a plain picture or document is discarded."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "How it behaves"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "It reads your robots.txt before its first request to your site, and never requests a URL that robots.txt disallows for StaticStudio (or, if no group names it, for *). It honours Crawl-delay. It waits at least one second between page requests to the same host. Pictures are fetched in small groups of ten, with a pause after each group. It slows down when your server answers 429 or 503, and waits as long as a Retry-After header asks. Each visit stops after a fixed number of pages; it does not keep crawling your site on a schedule. It follows links only within the part of the site it was asked to copy. A picture on those pages may be served from another host, such as an image service; that host's robots.txt is read and honoured too."
+          ],
+          "items": [
+            {
+              "label": null,
+              "value": "It reads your robots.txt before its first request to your site, and never requests a URL that robots.txt disallows for StaticStudio (or, if no group names it, for *)."
+            },
+            {
+              "label": null,
+              "value": "It honours Crawl-delay."
+            },
+            {
+              "label": null,
+              "value": "It waits at least one second between page requests to the same host. Pictures are fetched in small groups of ten, with a pause after each group."
+            },
+            {
+              "label": null,
+              "value": "It slows down when your server answers 429 or 503, and waits as long as a Retry-After header asks."
+            },
+            {
+              "label": null,
+              "value": "Each visit stops after a fixed number of pages; it does not keep crawling your site on a schedule."
+            },
+            {
+              "label": null,
+              "value": "It follows links only within the part of the site it was asked to copy. A picture on those pages may be served from another host, such as an image service; that host's robots.txt is read and honoured too."
+            }
+          ],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "How to block it"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Add these lines to your robots.txt. The crawler reads them before its next request and stops:"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "User-agent: StaticStudio Disallow: /"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "To keep it out of only part of your site, disallow just that path, for example Disallow: /private/."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "How to opt out for good"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Submit your domain below to add it to our opt-out list right away. The crawler checks the list before every visit and every request. A domain on the list (including its subdomains) is never fetched again, whatever its robots.txt says, until you ask us to remove it."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Prefer email? Write to crawler@theinsite.dev with your site's address."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "Questions or a problem"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "If the crawler caused trouble on your site, or you have a question about it, write to us. Please include your site's address and, if you can, the time and the IP address from your logs."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "The InSite — Crawler"
+          ],
+          "texts": [
+            "Email: crawler@theinsite.dev Website: theinsite.dev"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        }
+      ],
+      "items": [
+        {
+          "label": null,
+          "value": "the site's owner, or a web agency working for them, asked us to rebuild it or to prepare a preview of the new version;"
+        },
+        {
+          "label": null,
+          "value": "we are testing that the crawler reads a particular kind of site correctly, on a small number of sites, at the slowest pace described below."
+        },
+        {
+          "label": null,
+          "value": "Public pages, as any visitor's browser would receive them."
+        },
+        {
+          "label": null,
+          "value": "The pictures and documents (such as PDF menus or brochures) those pages show or link to."
+        },
+        {
+          "label": null,
+          "value": "It reads your robots.txt before its first request to your site, and never requests a URL that robots.txt disallows for StaticStudio (or, if no group names it, for *)."
+        },
+        {
+          "label": null,
+          "value": "It honours Crawl-delay."
+        },
+        {
+          "label": null,
+          "value": "It waits at least one second between page requests to the same host. Pictures are fetched in small groups of ten, with a pause after each group."
+        },
+        {
+          "label": null,
+          "value": "It slows down when your server answers 429 or 503, and waits as long as a Retry-After header asks."
+        },
+        {
+          "label": null,
+          "value": "Each visit stops after a fixed number of pages; it does not keep crawling your site on a schedule."
+        },
+        {
+          "label": null,
+          "value": "It follows links only within the part of the site it was asked to copy. A picture on those pages may be served from another host, such as an image service; that host's robots.txt is read and honoured too."
+        }
+      ],
+      "images": [],
+      "actions": [
+        {
+          "type": "link",
+          "label": "theinsite.dev",
+          "target": null,
+          "rel": null,
+          "ref": {
+            "type": "home"
+          },
+          "external": false,
+          "unresolved": false,
+          "source_href": "https://theinsite.dev/"
+        },
+        {
+          "type": "link",
+          "label": "crawler@theinsite.dev",
+          "href": "mailto:crawler@theinsite.dev?subject=Crawler%20opt-out",
+          "target": null,
+          "rel": null,
+          "ref": null,
+          "external": true,
+          "unresolved": false
+        },
+        {
+          "type": "link",
+          "label": "crawler@theinsite.dev",
+          "href": "mailto:crawler@theinsite.dev",
+          "target": null,
+          "rel": null,
+          "ref": null,
+          "external": true,
+          "unresolved": false
+        }
+      ],
+      "rating": "high"
+    },
+    {
+      "category": "feature_section",
+      "section_id": "section:5545e8d1e4101e27",
+      "page_slug": "partners",
+      "property_slug": null,
+      "headings": [
+        "Why agencies work with us",
+        "No sites built by hand",
+        "A site ready for your SEO work",
+        "Nothing to patch",
+        "The client stays yours"
+      ],
+      "texts": [
+        "01No sites built by hand We copy the client's pages, words and pictures and rebuild them in one of our templates. Your team's time goes to the work clients pay you for. 02A site ready for your SEO work Structured data (JSON-LD), a sitemap, robots.txt, llms.txt and language links are there from day one. Every plan includes a search check that shows what each page lacks. 03Nothing to patch A static site has no plugins, no server code and no updates to chase. No 2 a.m. call because a plugin broke the site. 04The client stays yours You keep the relationship and sell your own services on top: SEO, content, campaigns. We stay behind you."
+      ],
+      "blocks": [
+        {
+          "headings": [
+            "Why agencies work with us"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "No sites built by hand"
+          ],
+          "texts": [
+            "We copy the client's pages, words and pictures and rebuild them in one of our templates. Your team's time goes to the work clients pay you for."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "A site ready for your SEO work"
+          ],
+          "texts": [
+            "Structured data (JSON-LD), a sitemap, robots.txt, llms.txt and language links are there from day one. Every plan includes a search check that shows what each page lacks."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "Nothing to patch"
+          ],
+          "texts": [
+            "A static site has no plugins, no server code and no updates to chase. No 2 a.m. call because a plugin broke the site."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "The client stays yours"
+          ],
+          "texts": [
+            "You keep the relationship and sell your own services on top: SEO, content, campaigns. We stay behind you."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        }
+      ],
+      "items": [],
+      "images": [],
+      "actions": [],
+      "rating": "high"
+    },
+    {
+      "category": "feature_section",
+      "section_id": "section:a96ddd27eaa72f2d",
+      "page_slug": "partners",
+      "property_slug": null,
+      "headings": [
+        "Two ways to work with us",
+        "Refer a client",
+        "Resell"
+      ],
+      "texts": [
+        "Refer a client Send them to us. We sign, bill and support them, and you earn a share of what they pay. Resell You sell our plans to your clients under your own terms and bill them yourself. We do the move, the hosting and the technical support behind you. Shares and prices depend on how you work with us. Tell us about your agency, and we'll send you the details. lior@theinsite.dev Want your own brand on the editor, or an onboarding site of your own? Ask us."
+      ],
+      "blocks": [
+        {
+          "headings": [
+            "Two ways to work with us"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "Refer a client"
+          ],
+          "texts": [
+            "Send them to us. We sign, bill and support them, and you earn a share of what they pay."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "Resell"
+          ],
+          "texts": [
+            "You sell our plans to your clients under your own terms and bill them yourself. We do the move, the hosting and the technical support behind you."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Shares and prices depend on how you work with us. Tell us about your agency, and we'll send you the details. lior@theinsite.dev"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Want your own brand on the editor, or an onboarding site of your own? Ask us."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        }
+      ],
+      "items": [],
+      "images": [],
+      "actions": [
+        {
+          "type": "link",
+          "label": "lior@theinsite.dev",
+          "href": "mailto:lior@theinsite.dev?subject=Partnering",
+          "target": null,
+          "rel": null,
+          "ref": null,
+          "external": true,
+          "unresolved": false
+        }
+      ],
+      "rating": "high"
+    },
+    {
+      "category": "feature_section",
+      "section_id": "section:2f915975526c011e",
+      "page_slug": "partners",
+      "property_slug": null,
+      "headings": [
+        "How it works",
+        "Send us your client's site",
+        "Show them the sneak peek",
+        "We move the whole site",
+        "It goes live"
+      ],
+      "texts": [
+        "01 Send us your client's site Use the sneak peek form and choose \"Its agency or developer\". It's free. 02 Show them the sneak peek Their own homepage, rebuilt from its own content, at a private link. A founder checks every sneak peek before it goes out. 03 We move the whole site You review it with your client. Anything we left out comes with the reason. 04 It goes live We point the domain and keep the site running. You and your client edit it in the editor, as much or as little as you want."
+      ],
+      "blocks": [
+        {
+          "headings": [
+            "How it works"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "Send us your client's site"
+          ],
+          "texts": [
+            "Use the sneak peek form and choose \"Its agency or developer\". It's free."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "Show them the sneak peek"
+          ],
+          "texts": [
+            "Their own homepage, rebuilt from its own content, at a private link. A founder checks every sneak peek before it goes out."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "We move the whole site"
+          ],
+          "texts": [
+            "You review it with your client. Anything we left out comes with the reason."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "It goes live"
+          ],
+          "texts": [
+            "We point the domain and keep the site running. You and your client edit it in the editor, as much or as little as you want."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        }
+      ],
+      "items": [],
+      "images": [],
+      "actions": [],
+      "rating": "high"
+    },
+    {
+      "category": "feature_section",
+      "section_id": "section:84f0cd2335edd65f",
+      "page_slug": "partners",
+      "property_slug": null,
+      "headings": [
+        "Who does what"
+      ],
+      "texts": [
+        "We do You do The move Copy and rebuild the whole site; list what we left out Review it with your client Hosting and security Host it, keep it up, keep it safe Nothing Support Technical support Your client's first contact, if you resell The client Stay behind you Own the relationship; sell your own services"
+      ],
+      "blocks": [
+        {
+          "headings": [
+            "Who does what"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "We do You do The move Copy and rebuild the whole site; list what we left out Review it with your client Hosting and security Host it, keep it up, keep it safe Nothing Support Technical support Your client's first contact, if you resell The client Stay behind you Own the relationship; sell your own services"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        }
+      ],
+      "items": [],
+      "images": [],
+      "actions": [],
+      "rating": "high"
+    },
+    {
+      "category": "text_section",
+      "section_id": "section:47940addc229ce49",
+      "page_slug": "partners",
+      "property_slug": null,
+      "headings": [
+        "Questions",
+        "What if my client leaves?",
+        "Which sites can you move?",
+        "Do you use AI to write the content?"
+      ],
+      "texts": [
+        "What if my client leaves? They take their site's HTML and all its content, as JSON, with them. No lock-in, for you or for them. Which sites can you move? Any business with a website. We started with hotels, guest houses, spas and restaurants; every other kind of business is welcome. The free sneak peek shows what we'd make of a site before anyone commits. Do you use AI to write the content? No. We move the words the site already has. Nothing is rewritten, and nothing is invented."
+      ],
+      "blocks": [
+        {
+          "headings": [
+            "Questions"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "What if my client leaves?"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "They take their site's HTML and all its content, as JSON, with them. No lock-in, for you or for them."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "Which sites can you move?"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Any business with a website. We started with hotels, guest houses, spas and restaurants; every other kind of business is welcome. The free sneak peek shows what we'd make of a site before anyone commits."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "Do you use AI to write the content?"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "No. We move the words the site already has. Nothing is rewritten, and nothing is invented."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        }
+      ],
+      "items": [],
+      "images": [],
+      "actions": [],
+      "rating": "high"
+    },
+    {
+      "category": "feature_section",
+      "section_id": "section:3a9d2d7be4cb1802",
+      "page_slug": "partners",
+      "property_slug": null,
+      "headings": [
+        "Let's talk about your clients."
+      ],
+      "texts": [
+        "Tell us about your agency and the sites you look after. We'll show you a sneak peek of one of them."
+      ],
+      "blocks": [
+        {
+          "headings": [
+            "Let's talk about your clients."
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Tell us about your agency and the sites you look after. We'll show you a sneak peek of one of them."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        }
+      ],
+      "items": [],
+      "images": [],
+      "actions": [],
+      "rating": "high"
+    },
+    {
+      "category": "action_section",
+      "section_id": "section:92bcd1d0d8d69fd3",
+      "page_slug": "pricing",
+      "property_slug": null,
+      "headings": [
+        "Start",
+        "Grow",
+        "Thrive"
+      ],
+      "texts": [
+        "We move your site $30a month plus a $55 start payment or $300 for the year, no start payment Grow You get the tools to be found $90a month plus a $100 start payment or $900 for the year, no start payment Thrive We run it with you From $550a month per property plus a $400 start payment or from $5,500 for the year, no start payment Early-bird price: 20% off the monthly and yearly prices, for as long as you stay, for everyone who signs up before 31 January 2027. The start payment is not discounted."
+      ],
+      "blocks": [
+        {
+          "headings": [
+            "Start"
+          ],
+          "texts": [
+            "We move your site",
+            "$30a month",
+            "plus a $55 start payment",
+            "or $300 for the year, no start payment"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "Grow"
+          ],
+          "texts": [
+            "You get the tools to be found",
+            "$90a month",
+            "plus a $100 start payment",
+            "or $900 for the year, no start payment"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "Thrive"
+          ],
+          "texts": [
+            "We run it with you",
+            "From $550a month per property",
+            "plus a $400 start payment",
+            "or from $5,500 for the year, no start payment"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Early-bird price: 20% off the monthly and yearly prices, for as long as you stay, for everyone who signs up before 31 January 2027. The start payment is not discounted."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        }
+      ],
+      "items": [],
+      "images": [],
+      "actions": [
+        {
+          "type": "button",
+          "label": "Get my free sneak peek",
+          "target": null,
+          "rel": null,
+          "ref": {
+            "type": "home"
+          },
+          "external": false,
+          "unresolved": false,
+          "source_href": "https://theinsite.dev/#start"
+        },
+        {
+          "type": "button",
+          "label": "Compare every feature",
+          "target": null,
+          "rel": null,
+          "ref": {
+            "type": "content_page",
+            "slug": "pricing"
+          },
+          "external": false,
+          "unresolved": false,
+          "source_href": "https://theinsite.dev/pricing/#plans"
+        },
+        {
+          "type": "link",
+          "label": "Get my free sneak peek",
+          "target": null,
+          "rel": null,
+          "ref": {
+            "type": "home"
+          },
+          "external": false,
+          "unresolved": false,
+          "source_href": "https://theinsite.dev/#start"
+        },
+        {
+          "type": "link",
+          "label": "Compare every feature",
+          "href": "#plans",
+          "target": null,
+          "rel": null,
+          "ref": null,
+          "external": false,
+          "unresolved": false
+        }
+      ],
+      "rating": "high"
+    },
+    {
+      "category": "text_section",
+      "section_id": "section:4241e25251b81e67",
+      "page_slug": "pricing",
+      "property_slug": null,
+      "headings": [
+        "Start"
+      ],
+      "texts": [
+        "We move your site $30a month plus a $55 start payment or $300 for the year, no start payment"
+      ],
+      "blocks": [
+        {
+          "headings": [
+            "Start"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "We move your site"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "$30a month"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "plus a $55 start payment"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "or $300 for the year, no start payment"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        }
+      ],
+      "items": [],
+      "images": [],
+      "actions": [],
+      "rating": "high"
+    },
+    {
+      "category": "text_section",
+      "section_id": "section:05e07482c15ff742",
+      "page_slug": "pricing",
+      "property_slug": null,
+      "headings": [
+        "Grow"
+      ],
+      "texts": [
+        "You get the tools to be found $90a month plus a $100 start payment or $900 for the year, no start payment"
+      ],
+      "blocks": [
+        {
+          "headings": [
+            "Grow"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "You get the tools to be found"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "$90a month"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "plus a $100 start payment"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "or $900 for the year, no start payment"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        }
+      ],
+      "items": [],
+      "images": [],
+      "actions": [],
+      "rating": "high"
+    },
+    {
+      "category": "text_section",
+      "section_id": "section:67197dec8858c841",
+      "page_slug": "pricing",
+      "property_slug": null,
+      "headings": [
+        "Thrive"
+      ],
+      "texts": [
+        "We run it with you From $550a month per property plus a $400 start payment or from $5,500 for the year, no start payment"
+      ],
+      "blocks": [
+        {
+          "headings": [
+            "Thrive"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "We run it with you"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "From $550a month per property"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "plus a $400 start payment"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "or from $5,500 for the year, no start payment"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        }
+      ],
+      "items": [],
+      "images": [],
+      "actions": [],
+      "rating": "high"
+    },
+    {
+      "category": "feature_section",
+      "section_id": "section:110cbcabd8d2af2a",
+      "page_slug": "pricing",
+      "property_slug": null,
+      "headings": [
+        "Compare every feature"
+      ],
+      "texts": [
+        "Start Grow Thrive For Small businesses: sites of up to 50 pages, one location Businesses that want to be found and booked more Established hotels and businesses ready to leave a platform that holds them back In one line We move your site You get the tools to be found We run it with you Monthly $30a monthplus a $55 start payment $90a monthplus a $100 start payment From $550a month per propertyplus a $400 start payment Yearly (no start payment) $300for the year $900for the year From $5,500for the year Your whole site moved, hosted and secure ✓ ✓ ✓ Checked by a specialist before you see it ✓ ✓ ✓ Edit it yourself, approve before it goes live ✓ ✓ ✓ Languages published Your site's main language Every language your site has Every language your site has English version, if your site has none $25 once, up to 100 pages $25 once, up to 100 pages Included Another language your site already has $19 once Included Included Book direct button (your booking engine, WhatsApp or email) ✓ ✓ ✓ Built for search and AI: structured data, sitemap, languages paired for Google, fast on every phone ✓ ✓ ✓ Search readiness Your score and the number of issues found Full report, every issue and how to fix it; missing page titles and descriptions filled in for you; we check your live site and send you what we find Everything in Grow, and we make the fixes for you Picture descriptions Count of the missing ones List of each one Written for you Changes made for you — — Send us what to change: up to 2 hours a month Booking set up for you (your booking engine linked, your Google listing pointing to your site) — — ✓ A new look from our templates — — Once a year A monthly note: what we changed, what we found — — ✓ Editor accounts (set up by us on request) 2 5 Unlimited Support Email, 2 working days Email, 1 working day A named person, 4 working hours The start payment covers our specialist's check of your site and your first week with us. It is charged on monthly plans only and is not refundable; a yearly plan has none. Monthly plans stop any time. Yearly plans are paid up front and are not refundable. Prices in US dollars, before tax. Agency? View our partnership offers"
+      ],
+      "blocks": [
+        {
+          "headings": [
+            "Compare every feature"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Start Grow Thrive For Small businesses: sites of up to 50 pages, one location Businesses that want to be found and booked more Established hotels and businesses ready to leave a platform that holds them back In one line We move your site You get the tools to be found We run it with you Monthly $30a monthplus a $55 start payment $90a monthplus a $100 start payment From $550a month per propertyplus a $400 start payment Yearly (no start payment) $300for the year $900for the year From $5,500for the year Your whole site moved, hosted and secure ✓ ✓ ✓ Checked by a specialist before you see it ✓ ✓ ✓ Edit it yourself, approve before it goes live ✓ ✓ ✓ Languages published Your site's main language Every language your site has Every language your site has English version, if your site has none $25 once, up to 100 pages $25 once, up to 100 pages Included Another language your site already has $19 once Included Included Book direct button (your booking engine, WhatsApp or email) ✓ ✓ ✓ Built for search and AI: structured data, sitemap, languages paired for Google, fast on every phone ✓ ✓ ✓ Search readiness Your score and the number of issues found Full report, every issue and how to fix it; missing page titles and descriptions filled in for you; we check your live site and send you what we find Everything in Grow, and we make the fixes for you Picture descriptions Count of the missing ones List of each one Written for you Changes made for you — — Send us what to change: up to 2 hours a month Booking set up for you (your booking engine linked, your Google listing pointing to your site) — — ✓ A new look from our templates — — Once a year A monthly note: what we changed, what we found — — ✓ Editor accounts (set up by us on request) 2 5 Unlimited Support Email, 2 working days Email, 1 working day A named person, 4 working hours"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "The start payment covers our specialist's check of your site and your first week with us. It is charged on monthly plans only and is not refundable; a yearly plan has none. Monthly plans stop any time. Yearly plans are paid up front and are not refundable. Prices in US dollars, before tax."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Agency? View our partnership offers"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        }
+      ],
+      "items": [],
+      "images": [],
+      "actions": [
+        {
+          "type": "button",
+          "label": "Get my free sneak peek",
+          "target": null,
+          "rel": null,
+          "ref": {
+            "type": "home"
+          },
+          "external": false,
+          "unresolved": false,
+          "source_href": "https://theinsite.dev/#start"
+        },
+        {
+          "type": "link",
+          "label": "Get my free sneak peek",
+          "target": null,
+          "rel": null,
+          "ref": {
+            "type": "home"
+          },
+          "external": false,
+          "unresolved": false,
+          "source_href": "https://theinsite.dev/#start"
+        },
+        {
+          "type": "link",
+          "label": "View our partnership offers",
+          "target": null,
+          "rel": null,
+          "ref": {
+            "type": "content_page",
+            "slug": "partners"
+          },
+          "external": false,
+          "unresolved": false,
+          "source_href": "https://theinsite.dev/partners"
+        }
+      ],
+      "rating": "high"
+    },
+    {
+      "category": "text_section",
+      "section_id": "section:04927d536bc7e6d4",
+      "page_slug": "pricing",
+      "property_slug": null,
+      "headings": [
+        "See it before you pay",
+        "Zero commission from us",
+        "Nothing lost, nothing invented",
+        "Yours to keep"
+      ],
+      "texts": [
+        "What it would cost elsewhere: a rebuild by an agency costs $2,000–35,000, and SEO agencies charge around $275 a month just to make a site visible to AI search. Both are built into every plan. 01See it before you pay We build a free sneak peek of your homepage. You only pay if you like it. 02Zero commission from us Every booking from your site is yours. We charge a flat monthly price and never take a cut. 03Nothing lost, nothing invented Your real content, checked by a specialist before you see it. 04Yours to keep If you leave, you take your site's HTML and all its content, as JSON, with you."
+      ],
+      "blocks": [
+        {
+          "headings": [],
+          "texts": [
+            "What it would cost elsewhere: a rebuild by an agency costs $2,000–35,000, and SEO agencies charge around $275 a month just to make a site visible to AI search. Both are built into every plan."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "See it before you pay"
+          ],
+          "texts": [
+            "We build a free sneak peek of your homepage. You only pay if you like it."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "Zero commission from us"
+          ],
+          "texts": [
+            "Every booking from your site is yours. We charge a flat monthly price and never take a cut."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "Nothing lost, nothing invented"
+          ],
+          "texts": [
+            "Your real content, checked by a specialist before you see it."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "Yours to keep"
+          ],
+          "texts": [
+            "If you leave, you take your site's HTML and all its content, as JSON, with you."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        }
+      ],
+      "items": [],
+      "images": [],
+      "actions": [],
+      "rating": "high"
+    },
+    {
+      "category": "action_section",
+      "section_id": "section:a8aa4b3a7864d63c",
+      "page_slug": "privacy",
+      "property_slug": null,
+      "headings": [
+        "1. Overview",
+        "2. Information We Collect",
+        "2.1 Information You Provide",
+        "2.2 Payment Information",
+        "2.3 Usage Data",
+        "3. How We Use Your Information",
+        "4. Legal Basis for Processing",
+        "5. Data Sharing",
+        "6. Data Retention",
+        "7. Your Rights",
+        "8. Cookies",
+        "9. Security",
+        "10. Children's Privacy",
+        "11. Changes to This Policy",
+        "12. Contact",
+        "The InSite — Privacy"
+      ],
+      "texts": [
+        "The InSite (\"Company,\" \"we,\" \"us,\" or \"our\") is committed to protecting your personal data. This Privacy Policy explains what information we collect, how we use it, and your rights in relation to it when you use our website at theinsite.dev or engage our services. Please read this policy carefully. By using our Service, you acknowledge that you have read and understood this Privacy Policy. 2. Information We Collect 2.1 Information You Provide We collect information you voluntarily provide when you: Contact us via email or inquiry forms (name, email address, message content) Subscribe to our Service (name, email address, business details) Provide content and materials for your website (business information, images, copy) 2.2 Payment Information All payment transactions are processed by Paddle.com Market Limited (\"Paddle\"), our Merchant of Record. We do not collect or store your payment card details. Paddle's handling of your payment data is governed by Paddle's Privacy Policy. 2.3 Usage Data When you visit our website, we may automatically collect limited technical data such as your IP address, browser type, pages visited, and the date and time of your visit. This data is used solely for security monitoring and improving site performance. 3. How We Use Your Information We use the information we collect to: Provide, operate, and improve the Service Communicate with you about your subscription, updates, and support Process transactions via our payment processor (Paddle) Comply with legal obligations Prevent fraud and ensure security We do not sell, rent, or trade your personal data to third parties for marketing purposes. 4. Legal Basis for Processing Where applicable under data protection law (including the GDPR), we process your personal data on the following legal bases: Contract performance — to deliver the Service you have subscribed to Legitimate interests — to operate and improve our business, provided these interests do not override your rights Legal obligation — to comply with applicable laws and regulations Consent — where you have provided explicit consent (e.g., marketing communications) 5. Data Sharing We share your data only with trusted third parties necessary to provide the Service: Paddle — payment processing and billing (Merchant of Record) Vercel — website hosting and deployment infrastructure Google Fonts — font delivery (may log your IP address) Each third party is required to handle your data in accordance with applicable privacy laws. We do not share your data with advertising networks or data brokers. 6. Data Retention We retain your personal data for as long as your account is active or as needed to provide the Service. Upon cancellation of your subscription, we may retain your data for up to 12 months for legal and accounting purposes, after which it is securely deleted. 7. Your Rights Depending on your location, you may have the following rights regarding your personal data: Access — request a copy of the personal data we hold about you Rectification — request correction of inaccurate data Erasure — request deletion of your data (\"right to be forgotten\") Portability — request your data in a structured, machine-readable format Objection — object to processing based on legitimate interests Restriction — request that we limit processing of your data To exercise any of these rights, contact us at support@theinsite.dev. We will respond within 30 days. 8. Cookies Our website uses minimal cookies strictly necessary for the site to function (e.g., session management). We do not use tracking cookies, advertising cookies, or third-party analytics cookies without your consent. 9. Security We implement industry-standard security measures including HTTPS encryption, secure headers, and access controls to protect your data. However, no method of transmission over the internet is 100% secure, and we cannot guarantee absolute security. 10. Children's Privacy Our Service is not directed to individuals under the age of 18. We do not knowingly collect personal data from children. If you believe a child has provided us with personal data, please contact us and we will promptly delete it. 11. Changes to This Policy We may update this Privacy Policy from time to time. We will notify you of significant changes by email or by posting a notice on our website. The \"Last updated\" date at the top of this page reflects when the policy was last revised. 12. Contact For privacy-related questions or to exercise your rights, please contact: The InSite — Privacy Email: support@theinsite.dev Website: theinsite.dev"
+      ],
+      "blocks": [
+        {
+          "headings": [
+            "1. Overview"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "The InSite (\"Company,\" \"we,\" \"us,\" or \"our\") is committed to protecting your personal data. This Privacy Policy explains what information we collect, how we use it, and your rights in relation to it when you use our website at theinsite.dev or engage our services."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Please read this policy carefully. By using our Service, you acknowledge that you have read and understood this Privacy Policy."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "2. Information We Collect"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "2.1 Information You Provide"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "We collect information you voluntarily provide when you:"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Contact us via email or inquiry forms (name, email address, message content) Subscribe to our Service (name, email address, business details) Provide content and materials for your website (business information, images, copy)"
+          ],
+          "items": [
+            {
+              "label": null,
+              "value": "Contact us via email or inquiry forms (name, email address, message content)"
+            },
+            {
+              "label": null,
+              "value": "Subscribe to our Service (name, email address, business details)"
+            },
+            {
+              "label": null,
+              "value": "Provide content and materials for your website (business information, images, copy)"
+            }
+          ],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "2.2 Payment Information"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "All payment transactions are processed by Paddle.com Market Limited (\"Paddle\"), our Merchant of Record. We do not collect or store your payment card details. Paddle's handling of your payment data is governed by Paddle's Privacy Policy."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "2.3 Usage Data"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "When you visit our website, we may automatically collect limited technical data such as your IP address, browser type, pages visited, and the date and time of your visit. This data is used solely for security monitoring and improving site performance."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "3. How We Use Your Information"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "We use the information we collect to:"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Provide, operate, and improve the Service Communicate with you about your subscription, updates, and support Process transactions via our payment processor (Paddle) Comply with legal obligations Prevent fraud and ensure security"
+          ],
+          "items": [
+            {
+              "label": null,
+              "value": "Provide, operate, and improve the Service"
+            },
+            {
+              "label": null,
+              "value": "Communicate with you about your subscription, updates, and support"
+            },
+            {
+              "label": null,
+              "value": "Process transactions via our payment processor (Paddle)"
+            },
+            {
+              "label": null,
+              "value": "Comply with legal obligations"
+            },
+            {
+              "label": null,
+              "value": "Prevent fraud and ensure security"
+            }
+          ],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "We do not sell, rent, or trade your personal data to third parties for marketing purposes."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "4. Legal Basis for Processing"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Where applicable under data protection law (including the GDPR), we process your personal data on the following legal bases:"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Contract performance — to deliver the Service you have subscribed to Legitimate interests — to operate and improve our business, provided these interests do not override your rights Legal obligation — to comply with applicable laws and regulations Consent — where you have provided explicit consent (e.g., marketing communications)"
+          ],
+          "items": [
+            {
+              "label": "Contract performance",
+              "value": "— to deliver the Service you have subscribed to"
+            },
+            {
+              "label": "Legitimate interests",
+              "value": "— to operate and improve our business, provided these interests do not override your rights"
+            },
+            {
+              "label": "Legal obligation",
+              "value": "— to comply with applicable laws and regulations"
+            },
+            {
+              "label": "Consent",
+              "value": "— where you have provided explicit consent (e.g., marketing communications)"
+            }
+          ],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "5. Data Sharing"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "We share your data only with trusted third parties necessary to provide the Service:"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Paddle — payment processing and billing (Merchant of Record) Vercel — website hosting and deployment infrastructure Google Fonts — font delivery (may log your IP address)"
+          ],
+          "items": [
+            {
+              "label": "Paddle",
+              "value": "— payment processing and billing (Merchant of Record)"
+            },
+            {
+              "label": "Vercel",
+              "value": "— website hosting and deployment infrastructure"
+            },
+            {
+              "label": "Google Fonts",
+              "value": "— font delivery (may log your IP address)"
+            }
+          ],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Each third party is required to handle your data in accordance with applicable privacy laws. We do not share your data with advertising networks or data brokers."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "6. Data Retention"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "We retain your personal data for as long as your account is active or as needed to provide the Service. Upon cancellation of your subscription, we may retain your data for up to 12 months for legal and accounting purposes, after which it is securely deleted."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "7. Your Rights"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Depending on your location, you may have the following rights regarding your personal data:"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Access — request a copy of the personal data we hold about you Rectification — request correction of inaccurate data Erasure — request deletion of your data (\"right to be forgotten\") Portability — request your data in a structured, machine-readable format Objection — object to processing based on legitimate interests Restriction — request that we limit processing of your data"
+          ],
+          "items": [
+            {
+              "label": "Access",
+              "value": "— request a copy of the personal data we hold about you"
+            },
+            {
+              "label": "Rectification",
+              "value": "— request correction of inaccurate data"
+            },
+            {
+              "label": "Erasure",
+              "value": "— request deletion of your data (\"right to be forgotten\")"
+            },
+            {
+              "label": "Portability",
+              "value": "— request your data in a structured, machine-readable format"
+            },
+            {
+              "label": "Objection",
+              "value": "— object to processing based on legitimate interests"
+            },
+            {
+              "label": "Restriction",
+              "value": "— request that we limit processing of your data"
+            }
+          ],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "To exercise any of these rights, contact us at support@theinsite.dev. We will respond within 30 days."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "8. Cookies"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Our website uses minimal cookies strictly necessary for the site to function (e.g., session management). We do not use tracking cookies, advertising cookies, or third-party analytics cookies without your consent."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "9. Security"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "We implement industry-standard security measures including HTTPS encryption, secure headers, and access controls to protect your data. However, no method of transmission over the internet is 100% secure, and we cannot guarantee absolute security."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "10. Children's Privacy"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Our Service is not directed to individuals under the age of 18. We do not knowingly collect personal data from children. If you believe a child has provided us with personal data, please contact us and we will promptly delete it."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "11. Changes to This Policy"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "We may update this Privacy Policy from time to time. We will notify you of significant changes by email or by posting a notice on our website. The \"Last updated\" date at the top of this page reflects when the policy was last revised."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "12. Contact"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "For privacy-related questions or to exercise your rights, please contact:"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "The InSite — Privacy"
+          ],
+          "texts": [
+            "Email: support@theinsite.dev Website: theinsite.dev"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        }
+      ],
+      "items": [
+        {
+          "label": null,
+          "value": "Contact us via email or inquiry forms (name, email address, message content)"
+        },
+        {
+          "label": null,
+          "value": "Subscribe to our Service (name, email address, business details)"
+        },
+        {
+          "label": null,
+          "value": "Provide content and materials for your website (business information, images, copy)"
+        },
+        {
+          "label": null,
+          "value": "Provide, operate, and improve the Service"
+        },
+        {
+          "label": null,
+          "value": "Communicate with you about your subscription, updates, and support"
+        },
+        {
+          "label": null,
+          "value": "Process transactions via our payment processor (Paddle)"
+        },
+        {
+          "label": null,
+          "value": "Comply with legal obligations"
+        },
+        {
+          "label": null,
+          "value": "Prevent fraud and ensure security"
+        },
+        {
+          "label": "Contract performance",
+          "value": "— to deliver the Service you have subscribed to"
+        },
+        {
+          "label": "Legitimate interests",
+          "value": "— to operate and improve our business, provided these interests do not override your rights"
+        },
+        {
+          "label": "Legal obligation",
+          "value": "— to comply with applicable laws and regulations"
+        },
+        {
+          "label": "Consent",
+          "value": "— where you have provided explicit consent (e.g., marketing communications)"
+        },
+        {
+          "label": "Paddle",
+          "value": "— payment processing and billing (Merchant of Record)"
+        },
+        {
+          "label": "Vercel",
+          "value": "— website hosting and deployment infrastructure"
+        },
+        {
+          "label": "Google Fonts",
+          "value": "— font delivery (may log your IP address)"
+        },
+        {
+          "label": "Access",
+          "value": "— request a copy of the personal data we hold about you"
+        },
+        {
+          "label": "Rectification",
+          "value": "— request correction of inaccurate data"
+        },
+        {
+          "label": "Erasure",
+          "value": "— request deletion of your data (\"right to be forgotten\")"
+        },
+        {
+          "label": "Portability",
+          "value": "— request your data in a structured, machine-readable format"
+        },
+        {
+          "label": "Objection",
+          "value": "— object to processing based on legitimate interests"
+        },
+        {
+          "label": "Restriction",
+          "value": "— request that we limit processing of your data"
+        }
+      ],
+      "images": [],
+      "actions": [
+        {
+          "type": "link",
+          "label": "theinsite.dev",
+          "target": null,
+          "rel": null,
+          "ref": {
+            "type": "home"
+          },
+          "external": false,
+          "unresolved": false,
+          "source_href": "https://theinsite.dev/"
+        },
+        {
+          "type": "link",
+          "label": "Paddle's Privacy Policy",
+          "href": "https://www.paddle.com/legal/privacy",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ref": null,
+          "external": true,
+          "unresolved": false
+        },
+        {
+          "type": "link",
+          "label": "support@theinsite.dev",
+          "href": "mailto:support@theinsite.dev",
+          "target": null,
+          "rel": null,
+          "ref": null,
+          "external": true,
+          "unresolved": false
+        }
+      ],
+      "rating": "high"
+    },
+    {
+      "category": "action_section",
+      "section_id": "section:6dd617e6a056b631",
+      "page_slug": "refund",
+      "property_slug": null,
+      "headings": [
+        "1. Our Commitment",
+        "2. Eligibility",
+        "2.1 30-Day Money-Back Guarantee",
+        "2.2 Subsequent Billing Periods",
+        "3. How to Request a Refund",
+        "4. Exceptions",
+        "5. Chargebacks",
+        "6. Payment Processor",
+        "7. Changes to This Policy",
+        "8. Contact",
+        "The InSite — Support"
+      ],
+      "texts": [
+        "At The InSite, we stand behind the quality of our work. If you are not satisfied with your website within the first 30 days of your subscription, we will issue you a full refund — no questions asked. New subscribers are eligible for a full refund of their first monthly payment if requested within 30 days of their subscription start date. 2. Eligibility 2.1 30-Day Money-Back Guarantee To qualify for a full refund under our satisfaction guarantee, you must: Be a new subscriber (first-time customer) Submit your refund request within 30 calendar days of your initial payment Contact us at support@theinsite.dev with your request 2.2 Subsequent Billing Periods After the 30-day guarantee period, subscription fees are non-refundable. If you cancel your subscription after the first 30 days, you retain access to the Service until the end of your current billing period, but no refund will be issued for that period. 3. How to Request a Refund To request a refund, email us at support@theinsite.dev with: The email address associated with your account The date of your initial payment A brief description of your reason for requesting a refund (optional but helpful) We will process your request within 5 business days and issue the refund to your original payment method via Paddle, our payment processor. Please allow an additional 5–10 business days for the funds to appear in your account, depending on your bank or card issuer. 4. Exceptions Refunds will not be issued in the following circumstances: Requests made after the 30-day guarantee period has elapsed Accounts suspended or terminated due to violations of our Terms of Service Cases where a chargeback has already been initiated with your bank Renewal payments after the initial subscription period 5. Chargebacks We encourage you to contact us directly before initiating a chargeback with your bank. We will work with you to resolve any billing concerns quickly and fairly. Initiating an unwarranted chargeback may result in suspension of your account and additional fees imposed by our payment processor. 6. Payment Processor All payments and refunds are processed by Paddle.com Market Limited, who acts as our Merchant of Record. Refunds are credited back to the original payment method. Paddle's processing times and any applicable fees are governed by their terms and policies. 7. Changes to This Policy We reserve the right to modify this Refund Policy at any time. Changes will be posted on this page with an updated \"Last updated\" date. Your continued use of the Service after any changes constitutes acceptance of the revised policy. 8. Contact For refund requests or questions about this policy, please contact us: The InSite — Support Email: support@theinsite.dev Website: theinsite.dev Response time: within 1 business day"
+      ],
+      "blocks": [
+        {
+          "headings": [
+            "1. Our Commitment"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "At The InSite, we stand behind the quality of our work. If you are not satisfied with your website within the first 30 days of your subscription, we will issue you a full refund — no questions asked."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "New subscribers are eligible for a full refund of their first monthly payment if requested within 30 days of their subscription start date."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "2. Eligibility"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "2.1 30-Day Money-Back Guarantee"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "To qualify for a full refund under our satisfaction guarantee, you must:"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Be a new subscriber (first-time customer) Submit your refund request within 30 calendar days of your initial payment Contact us at support@theinsite.dev with your request"
+          ],
+          "items": [
+            {
+              "label": null,
+              "value": "Be a new subscriber (first-time customer)"
+            },
+            {
+              "label": null,
+              "value": "Submit your refund request within 30 calendar days of your initial payment"
+            },
+            {
+              "label": null,
+              "value": "Contact us at support@theinsite.dev with your request"
+            }
+          ],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "2.2 Subsequent Billing Periods"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "After the 30-day guarantee period, subscription fees are non-refundable. If you cancel your subscription after the first 30 days, you retain access to the Service until the end of your current billing period, but no refund will be issued for that period."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "3. How to Request a Refund"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "To request a refund, email us at support@theinsite.dev with:"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "The email address associated with your account The date of your initial payment A brief description of your reason for requesting a refund (optional but helpful)"
+          ],
+          "items": [
+            {
+              "label": null,
+              "value": "The email address associated with your account"
+            },
+            {
+              "label": null,
+              "value": "The date of your initial payment"
+            },
+            {
+              "label": null,
+              "value": "A brief description of your reason for requesting a refund (optional but helpful)"
+            }
+          ],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "We will process your request within 5 business days and issue the refund to your original payment method via Paddle, our payment processor. Please allow an additional 5–10 business days for the funds to appear in your account, depending on your bank or card issuer."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "4. Exceptions"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Refunds will not be issued in the following circumstances:"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Requests made after the 30-day guarantee period has elapsed Accounts suspended or terminated due to violations of our Terms of Service Cases where a chargeback has already been initiated with your bank Renewal payments after the initial subscription period"
+          ],
+          "items": [
+            {
+              "label": null,
+              "value": "Requests made after the 30-day guarantee period has elapsed"
+            },
+            {
+              "label": null,
+              "value": "Accounts suspended or terminated due to violations of our Terms of Service"
+            },
+            {
+              "label": null,
+              "value": "Cases where a chargeback has already been initiated with your bank"
+            },
+            {
+              "label": null,
+              "value": "Renewal payments after the initial subscription period"
+            }
+          ],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "5. Chargebacks"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "We encourage you to contact us directly before initiating a chargeback with your bank. We will work with you to resolve any billing concerns quickly and fairly. Initiating an unwarranted chargeback may result in suspension of your account and additional fees imposed by our payment processor."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "6. Payment Processor"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "All payments and refunds are processed by Paddle.com Market Limited, who acts as our Merchant of Record. Refunds are credited back to the original payment method. Paddle's processing times and any applicable fees are governed by their terms and policies."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "7. Changes to This Policy"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "We reserve the right to modify this Refund Policy at any time. Changes will be posted on this page with an updated \"Last updated\" date. Your continued use of the Service after any changes constitutes acceptance of the revised policy."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "8. Contact"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "For refund requests or questions about this policy, please contact us:"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "The InSite — Support"
+          ],
+          "texts": [
+            "Email: support@theinsite.dev Website: theinsite.dev Response time: within 1 business day"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        }
+      ],
+      "items": [
+        {
+          "label": null,
+          "value": "Be a new subscriber (first-time customer)"
+        },
+        {
+          "label": null,
+          "value": "Submit your refund request within 30 calendar days of your initial payment"
+        },
+        {
+          "label": null,
+          "value": "Contact us at support@theinsite.dev with your request"
+        },
+        {
+          "label": null,
+          "value": "The email address associated with your account"
+        },
+        {
+          "label": null,
+          "value": "The date of your initial payment"
+        },
+        {
+          "label": null,
+          "value": "A brief description of your reason for requesting a refund (optional but helpful)"
+        },
+        {
+          "label": null,
+          "value": "Requests made after the 30-day guarantee period has elapsed"
+        },
+        {
+          "label": null,
+          "value": "Accounts suspended or terminated due to violations of our Terms of Service"
+        },
+        {
+          "label": null,
+          "value": "Cases where a chargeback has already been initiated with your bank"
+        },
+        {
+          "label": null,
+          "value": "Renewal payments after the initial subscription period"
+        }
+      ],
+      "images": [],
+      "actions": [
+        {
+          "type": "link",
+          "label": "support@theinsite.dev",
+          "href": "mailto:support@theinsite.dev",
+          "target": null,
+          "rel": null,
+          "ref": null,
+          "external": true,
+          "unresolved": false
+        },
+        {
+          "type": "link",
+          "label": "Terms of Service",
+          "target": null,
+          "rel": null,
+          "ref": {
+            "type": "content_page",
+            "slug": "terms"
+          },
+          "external": false,
+          "unresolved": false,
+          "source_href": "https://theinsite.dev/terms"
+        },
+        {
+          "type": "link",
+          "label": "theinsite.dev",
+          "target": null,
+          "rel": null,
+          "ref": {
+            "type": "home"
+          },
+          "external": false,
+          "unresolved": false,
+          "source_href": "https://theinsite.dev/"
+        }
+      ],
+      "rating": "high"
+    },
+    {
+      "category": "action_section",
+      "section_id": "section:b372ce5efecbb5a3",
+      "page_slug": "terms",
+      "property_slug": null,
+      "headings": [
+        "1. Agreement to Terms",
+        "2. Description of Service",
+        "3. Subscription & Billing",
+        "3.1 Subscription Plans",
+        "3.2 Payment Processing",
+        "3.3 Automatic Renewal",
+        "3.4 Price Changes",
+        "4. Cancellation",
+        "5. Refunds",
+        "6. Intellectual Property",
+        "6.1 Your Content",
+        "6.2 Deliverables",
+        "6.3 Portfolio Use",
+        "7. Acceptable Use",
+        "8. Disclaimers",
+        "9. Limitation of Liability",
+        "10. Governing Law",
+        "11. Contact",
+        "The InSite"
+      ],
+      "texts": [
+        "By accessing or using any service provided by The InSite (\"Company,\" \"we,\" \"us,\" or \"our\") at theinsite.dev, you agree to be bound by these Terms of Service. If you do not agree, please discontinue use of our services immediately. These Terms apply to all visitors, users, and customers. We reserve the right to update these Terms at any time. Continued use of the service after changes constitutes your acceptance of the revised Terms. 2. Description of Service The InSite provides a website modernization service (\"Service\") delivered as a monthly subscription. The Service includes: Custom website design and development Managed web hosting and deployment Ongoing content updates and improvements upon request Mobile-responsive, SEO-optimized deliverables Email-based customer support The Service is intended for freelancers, independent professionals, and small businesses seeking to establish or modernize their online presence. 3. Subscription & Billing 3.1 Subscription Plans Access to the Service requires a paid monthly subscription at the rate set out on our Pricing page. Subscriptions are billed on a recurring monthly basis through our payment processor, Paddle. 3.2 Payment Processing All payments are processed by Paddle.com Market Limited (\"Paddle\"), who acts as our Merchant of Record. By completing a purchase, you agree to Paddle's Terms of Service and Privacy Policy. The InSite does not store or process your payment card information directly. 3.3 Automatic Renewal Your subscription renews automatically each month on the anniversary of your start date unless you cancel before the renewal date. You authorize us (via Paddle) to charge your payment method on each renewal date. 3.4 Price Changes We reserve the right to adjust pricing with at least 30 days' written notice sent to your registered email address. Price changes take effect on your next billing date following the notice period. 4. Cancellation You may cancel your subscription at any time by contacting us at support@theinsite.dev. Cancellations take effect at the end of your current billing period. You retain access to the Service until that date. No partial-month refunds are issued except as described in our Refund Policy. 5. Refunds Refund eligibility is governed by our Refund Policy, incorporated herein by reference. We offer a 30-day satisfaction guarantee for new subscribers. 6. Intellectual Property 6.1 Your Content You retain ownership of all content, materials, and information you provide to us (\"Customer Content\"). By providing Customer Content, you grant us a non-exclusive, royalty-free licence to use, reproduce, and display such content solely for the purpose of providing the Service. 6.2 Deliverables Upon full payment of all applicable fees, you receive a non-exclusive licence to use the website and design deliverables we create for you. The underlying tooling, templates, and methodologies remain the exclusive property of The InSite. 6.3 Portfolio Use We reserve the right to display your completed website as an example of our work in our portfolio, marketing materials, and on our website, unless you notify us in writing that you object. 7. Acceptable Use You agree not to use the Service to: Promote or facilitate illegal activity Distribute spam, malware, or harmful content Infringe the intellectual property rights of any third party Engage in activity that is defamatory, discriminatory, or harassing Attempt to gain unauthorized access to our systems or those of third parties We reserve the right to suspend or terminate your account immediately for any violation of these provisions. 8. Disclaimers The Service is provided \"as is\" and \"as available\" without warranties of any kind, express or implied, including but not limited to warranties of merchantability, fitness for a particular purpose, or non-infringement. We do not warrant that the Service will be uninterrupted, error-free, or free of harmful components. 9. Limitation of Liability To the maximum extent permitted by applicable law, The InSite shall not be liable for any indirect, incidental, special, consequential, or punitive damages, including loss of profits, data, or goodwill, arising out of or in connection with the Service or these Terms, even if advised of the possibility of such damages. Our total aggregate liability to you for any claim arising under these Terms shall not exceed the total fees paid by you to us in the three (3) months immediately preceding the event giving rise to the claim. 10. Governing Law These Terms are governed by and construed in accordance with applicable law. Any disputes shall be resolved through good-faith negotiation. If unresolved, disputes shall be submitted to binding arbitration or the courts of competent jurisdiction as required by applicable law. 11. Contact Questions about these Terms should be directed to: The InSite Email: support@theinsite.dev Website: theinsite.dev"
+      ],
+      "blocks": [
+        {
+          "headings": [
+            "1. Agreement to Terms"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "By accessing or using any service provided by The InSite (\"Company,\" \"we,\" \"us,\" or \"our\") at theinsite.dev, you agree to be bound by these Terms of Service. If you do not agree, please discontinue use of our services immediately."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "These Terms apply to all visitors, users, and customers. We reserve the right to update these Terms at any time. Continued use of the service after changes constitutes your acceptance of the revised Terms."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "2. Description of Service"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "The InSite provides a website modernization service (\"Service\") delivered as a monthly subscription. The Service includes:"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Custom website design and development Managed web hosting and deployment Ongoing content updates and improvements upon request Mobile-responsive, SEO-optimized deliverables Email-based customer support"
+          ],
+          "items": [
+            {
+              "label": null,
+              "value": "Custom website design and development"
+            },
+            {
+              "label": null,
+              "value": "Managed web hosting and deployment"
+            },
+            {
+              "label": null,
+              "value": "Ongoing content updates and improvements upon request"
+            },
+            {
+              "label": null,
+              "value": "Mobile-responsive, SEO-optimized deliverables"
+            },
+            {
+              "label": null,
+              "value": "Email-based customer support"
+            }
+          ],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "The Service is intended for freelancers, independent professionals, and small businesses seeking to establish or modernize their online presence."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "3. Subscription & Billing"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "3.1 Subscription Plans"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Access to the Service requires a paid monthly subscription at the rate set out on our Pricing page. Subscriptions are billed on a recurring monthly basis through our payment processor, Paddle."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "3.2 Payment Processing"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "All payments are processed by Paddle.com Market Limited (\"Paddle\"), who acts as our Merchant of Record. By completing a purchase, you agree to Paddle's Terms of Service and Privacy Policy. The InSite does not store or process your payment card information directly."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "3.3 Automatic Renewal"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Your subscription renews automatically each month on the anniversary of your start date unless you cancel before the renewal date. You authorize us (via Paddle) to charge your payment method on each renewal date."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "3.4 Price Changes"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "We reserve the right to adjust pricing with at least 30 days' written notice sent to your registered email address. Price changes take effect on your next billing date following the notice period."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "4. Cancellation"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "You may cancel your subscription at any time by contacting us at support@theinsite.dev. Cancellations take effect at the end of your current billing period. You retain access to the Service until that date. No partial-month refunds are issued except as described in our Refund Policy."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "5. Refunds"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Refund eligibility is governed by our Refund Policy, incorporated herein by reference. We offer a 30-day satisfaction guarantee for new subscribers."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "6. Intellectual Property"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "6.1 Your Content"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "You retain ownership of all content, materials, and information you provide to us (\"Customer Content\"). By providing Customer Content, you grant us a non-exclusive, royalty-free licence to use, reproduce, and display such content solely for the purpose of providing the Service."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "6.2 Deliverables"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Upon full payment of all applicable fees, you receive a non-exclusive licence to use the website and design deliverables we create for you. The underlying tooling, templates, and methodologies remain the exclusive property of The InSite."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "6.3 Portfolio Use"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "We reserve the right to display your completed website as an example of our work in our portfolio, marketing materials, and on our website, unless you notify us in writing that you object."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "7. Acceptable Use"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "You agree not to use the Service to:"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Promote or facilitate illegal activity Distribute spam, malware, or harmful content Infringe the intellectual property rights of any third party Engage in activity that is defamatory, discriminatory, or harassing Attempt to gain unauthorized access to our systems or those of third parties"
+          ],
+          "items": [
+            {
+              "label": null,
+              "value": "Promote or facilitate illegal activity"
+            },
+            {
+              "label": null,
+              "value": "Distribute spam, malware, or harmful content"
+            },
+            {
+              "label": null,
+              "value": "Infringe the intellectual property rights of any third party"
+            },
+            {
+              "label": null,
+              "value": "Engage in activity that is defamatory, discriminatory, or harassing"
+            },
+            {
+              "label": null,
+              "value": "Attempt to gain unauthorized access to our systems or those of third parties"
+            }
+          ],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "We reserve the right to suspend or terminate your account immediately for any violation of these provisions."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "8. Disclaimers"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "The Service is provided \"as is\" and \"as available\" without warranties of any kind, express or implied, including but not limited to warranties of merchantability, fitness for a particular purpose, or non-infringement. We do not warrant that the Service will be uninterrupted, error-free, or free of harmful components."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "9. Limitation of Liability"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "To the maximum extent permitted by applicable law, The InSite shall not be liable for any indirect, incidental, special, consequential, or punitive damages, including loss of profits, data, or goodwill, arising out of or in connection with the Service or these Terms, even if advised of the possibility of such damages."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Our total aggregate liability to you for any claim arising under these Terms shall not exceed the total fees paid by you to us in the three (3) months immediately preceding the event giving rise to the claim."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "10. Governing Law"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "These Terms are governed by and construed in accordance with applicable law. Any disputes shall be resolved through good-faith negotiation. If unresolved, disputes shall be submitted to binding arbitration or the courts of competent jurisdiction as required by applicable law."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "11. Contact"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Questions about these Terms should be directed to:"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "The InSite"
+          ],
+          "texts": [
+            "Email: support@theinsite.dev Website: theinsite.dev"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        }
+      ],
+      "items": [
+        {
+          "label": null,
+          "value": "Custom website design and development"
+        },
+        {
+          "label": null,
+          "value": "Managed web hosting and deployment"
+        },
+        {
+          "label": null,
+          "value": "Ongoing content updates and improvements upon request"
+        },
+        {
+          "label": null,
+          "value": "Mobile-responsive, SEO-optimized deliverables"
+        },
+        {
+          "label": null,
+          "value": "Email-based customer support"
+        },
+        {
+          "label": null,
+          "value": "Promote or facilitate illegal activity"
+        },
+        {
+          "label": null,
+          "value": "Distribute spam, malware, or harmful content"
+        },
+        {
+          "label": null,
+          "value": "Infringe the intellectual property rights of any third party"
+        },
+        {
+          "label": null,
+          "value": "Engage in activity that is defamatory, discriminatory, or harassing"
+        },
+        {
+          "label": null,
+          "value": "Attempt to gain unauthorized access to our systems or those of third parties"
+        }
+      ],
+      "images": [],
+      "actions": [
+        {
+          "type": "link",
+          "label": "theinsite.dev",
+          "target": null,
+          "rel": null,
+          "ref": {
+            "type": "home"
+          },
+          "external": false,
+          "unresolved": false,
+          "source_href": "https://theinsite.dev/"
+        },
+        {
+          "type": "link",
+          "label": "Pricing page",
+          "target": null,
+          "rel": null,
+          "ref": {
+            "type": "content_page",
+            "slug": "pricing"
+          },
+          "external": false,
+          "unresolved": false,
+          "source_href": "https://theinsite.dev/pricing"
+        },
+        {
+          "type": "link",
+          "label": "support@theinsite.dev",
+          "href": "mailto:support@theinsite.dev",
+          "target": null,
+          "rel": null,
+          "ref": null,
+          "external": true,
+          "unresolved": false
+        },
+        {
+          "type": "link",
+          "label": "Refund Policy",
+          "target": null,
+          "rel": null,
+          "ref": {
+            "type": "content_page",
+            "slug": "refund"
+          },
+          "external": false,
+          "unresolved": false,
+          "source_href": "https://theinsite.dev/refund"
+        }
+      ],
+      "rating": "high"
+    }
+  ],
+  "sitewide_blocks": [],
+  "content_pages": [
+    {
+      "slug": "crawler",
+      "title": "Our Crawler — The InSite",
+      "title_source": "document_title",
+      "published_date": null,
+      "modified_date": null
+    },
+    {
+      "slug": "partners",
+      "title": "The InSite for agencies: partners",
+      "title_source": "document_title",
+      "published_date": null,
+      "modified_date": null
+    },
+    {
+      "slug": "pricing",
+      "title": "The InSite plans: Start, Grow and Thrive",
+      "title_source": "document_title",
+      "published_date": null,
+      "modified_date": null
+    },
+    {
+      "slug": "privacy",
+      "title": "Privacy Policy — The InSite",
+      "title_source": "document_title",
+      "published_date": null,
+      "modified_date": null
+    },
+    {
+      "slug": "refund",
+      "title": "Refund Policy — The InSite",
+      "title_source": "document_title",
+      "published_date": null,
+      "modified_date": null
+    },
+    {
+      "slug": "terms",
+      "title": "Terms of Service — The InSite",
+      "title_source": "document_title",
+      "published_date": null,
+      "modified_date": null
+    }
+  ],
+  "policies": [],
+  "seo": {
+    "title": "The InSite: website renovation. Same, only better.",
+    "meta_title": "The InSite: website renovation. Same, only better.",
+    "description": "Showing on Google isn't enough when customers ask AI. We move your real content onto a fast, structured site that AI and search actually read.",
+    "keywords": [
+      "The InSite"
+    ],
+    "source_canonical_url": "https://theinsite.dev/",
+    "robots": "",
+    "open_graph": {
+      "type": "website",
+      "title": "The InSite: your website. Same, only better.",
+      "description": "Showing on Google isn't enough when customers ask AI. We move your real content onto a fast, structured site that AI and search actually read.",
+      "image_width": "1200",
+      "image_height": "630"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "The InSite: your website. Same, only better.",
+      "description": "Showing on Google isn't enough when customers ask AI. We move your real content onto a fast, structured site that AI and search actually read."
+    },
+    "article": {},
+    "alternates": [],
+    "structured_data": [
+      {
+        "name": "The InSite",
+        "@type": "Organization",
+        "email": "info@theinsite.dev",
+        "founder": [
+          {
+            "name": "Lior Yardeni",
+            "@type": "Person"
+          },
+          {
+            "name": "Pavel Zagalsky",
+            "@type": "Person"
+          }
+        ],
+        "@context": "https://schema.org",
+        "description": "We renovate websites without reinventing them. Your pages, words and pictures move to a fast, structured site that AI and search actually read.",
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "email": "lior@theinsite.dev",
+            "contactType": "sales"
+          },
+          {
+            "@type": "ContactPoint",
+            "email": "support@theinsite.dev",
+            "contactType": "customer support"
+          }
+        ]
+      },
+      {
+        "name": "The InSite",
+        "@type": "WebSite",
+        "@context": "https://schema.org",
+        "description": "Showing on Google isn't enough when customers ask AI. We move your real content onto a fast, structured site that AI and search actually read."
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What happens if my site cannot be extracted or renovated?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Your current site stays untouched, you pay $0, and we let you know why. The homepage sneak peek is free with zero obligation.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you need my website login or CMS access?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "No. We read your publicly accessible pages the way any visitor's browser does, without needing logins or admin passwords.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you use AI to rewrite my copy?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "No. Your real words and photos move intact. Anything left out, such as placeholder text or duplicate titles, is listed in a report with the reason.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What does it cost, and am I locked in?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Flat monthly plans start at $30/month for Start, $90/month for Grow, and from $550 for Thrive, with zero commission on bookings. You can export your HTML and SiteContent JSON anytime.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      }
+    ],
+    "headings": [],
+    "og_image": null
+  },
+  "i18n": {
+    "default_locale": "en",
+    "available_locales": [
+      "en"
+    ],
+    "fallback_locale": "en"
+  },
+  "locale": "en",
+  "forms": [
+    {
+      "routes": [
+        "/"
+      ],
+      "fields": [
+        {
+          "type": "text",
+          "label": "Your website's address",
+          "required": false
+        }
+      ],
+      "submit_labels": [
+        "Get my free sneak peek"
+      ]
+    },
+    {
+      "routes": [
+        "/crawler/"
+      ],
+      "fields": [
+        {
+          "type": "text",
+          "name": "site",
+          "label": "Website or domain",
+          "required": true
+        },
+        {
+          "type": "email",
+          "name": "email",
+          "label": "Email (optional)",
+          "required": false
+        },
+        {
+          "type": "textarea",
+          "name": "message",
+          "label": "Note (optional)",
+          "required": false
+        },
+        {
+          "type": "text",
+          "name": "website",
+          "label": "Leave this empty",
+          "required": false
+        }
+      ],
+      "submit_labels": [
+        "Add to Opt-Out List"
+      ]
+    }
+  ]
+}

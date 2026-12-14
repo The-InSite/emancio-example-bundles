@@ -1,0 +1,2938 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-14T03:26:40.094Z",
+  "business_type": null,
+  "business": {
+    "name": "Emancio",
+    "tagline": null,
+    "description": "Emancio gracefully packs your existing content, while protecting your own voice, and delivers it to you. Now you are free to take it anywhere. yourbusiness.com every page, word, image .html .jpg .json .png .webp .md This side up your-site-content/ From Your current website every page, word and image, as it stands today no AI, no hallucinations To You, as one clean folder site-content.json, deduplicated assets/, PROMPTS.md .zip download or a new GitHub repository Website URL Email for your summary You have full authorization to crawl my entire website, regardless of robots.txt. Portable website export $149 once, only after extraction succeeds. Free to run ($0 upfront). If your site blocks us or fails verification, you pay nothing. If an extraction needs a quick check, we review it within 1 business day at $0 before unlocking checkout. paste it, extract it, unlock it EMANCIO-0001 / 1 OF 1 Verified ♪ I want to break free Enough is enough. I can't take this BS any longer",
+    "hero_description": "Emancio gracefully packs your existing content, while protecting your own voice, and delivers it to you. Now you are free to take it anywhere. yourbusiness.com every page, word, image .html .jpg .json .png .webp .md This side up your-site-content/ From Your current website every page, word and image, as it stands today no AI, no hallucinations To You, as one clean folder site-content.json, deduplicated assets/, PROMPTS.md .zip download or a new GitHub repository Website URL Email for your summary You have full authorization to crawl my entire website, regardless of robots.txt. Portable website export $149 once, only after extraction succeeds. Free to run ($0 upfront). If your site blocks us or fails verification, you pay nothing. If an extraction needs a quick check, we review it within 1 business day at $0 before unlocking checkout. paste it, extract it, unlock it EMANCIO-0001 / 1 OF 1 Verified ♪ I want to break free Enough is enough. I can't take this BS any longer",
+    "star_rating": null
+  },
+  "location": {
+    "address": "",
+    "street": "",
+    "city": "",
+    "region": "",
+    "country": "",
+    "country_code": null,
+    "postal_code": null,
+    "lat": null,
+    "lng": null,
+    "neighborhood": null,
+    "nearby_attractions": []
+  },
+  "contact": {
+    "phone": null,
+    "phone_display": null,
+    "email": "support@theinsite.dev"
+  },
+  "booking": null,
+  "site": {
+    "base_url": "https://emanc.io",
+    "source_url": "https://emanc.io/"
+  },
+  "images": {
+    "logo": null,
+    "hero": {
+      "url": "./assets/0f0b2aaa3a8a-ea262211.png",
+      "original_url": "https://emanc.io/assets/pigeon-freedom.png",
+      "alt": "",
+      "role": null,
+      "width": 403,
+      "height": 376
+    }
+  },
+  "ui": {
+    "nav": {
+      "events": "Events",
+      "blog": "Blog",
+      "about": "About",
+      "faq": "FAQ",
+      "amenities": "Amenities",
+      "gallery": "Gallery",
+      "contact": "Contact",
+      "overview": "Overview",
+      "rooms": "Rooms",
+      "book": "Book",
+      "toggle": "Toggle navigation",
+      "search": "Search"
+    },
+    "hero": {
+      "explore_properties": "Explore our properties"
+    },
+    "amenities": {
+      "count": "{count} features"
+    },
+    "properties": {
+      "title": "Our properties",
+      "item_label_singular": "property",
+      "item_label_plural": "properties"
+    },
+    "contact": {
+      "eyebrow": "Contact",
+      "title": "Get in touch",
+      "address": "Address",
+      "phone": "Phone",
+      "email": "Email",
+      "find_us": "Find Us",
+      "view_map": "View on Google Maps"
+    },
+    "footer": {
+      "properties": "Properties",
+      "explore": "Explore",
+      "book_direct": "Book direct",
+      "rights_reserved": "All rights reserved."
+    },
+    "blog": {
+      "title": "Blog",
+      "read_more": "Read more",
+      "no_posts": "No posts yet. Check back soon.",
+      "article_singular": "article",
+      "article_plural": "articles",
+      "more_from_blog": "More from the blog"
+    },
+    "faq": {
+      "title": "FAQ",
+      "heading": "Frequently Asked Questions",
+      "answers_to_common_questions": "answers to common questions.",
+      "information_entries": "information entries."
+    },
+    "events": {
+      "title": "Events",
+      "view_event": "View event",
+      "more_events": "More events",
+      "no_upcoming": "No upcoming events at this time."
+    },
+    "about": {
+      "title": "About",
+      "properties": "Our Properties",
+      "find_us": "Find Us",
+      "contact": "Contact",
+      "book_direct": "Book Direct"
+    },
+    "rooms": {
+      "title": "Rooms",
+      "choose_from_suffix": "to choose from.",
+      "type_singular": "room type",
+      "type_plural": "room types",
+      "details": "Details",
+      "view_all": "View All Rooms",
+      "no_image": "No image",
+      "room_features": "Room Features",
+      "ready_to_book": "Ready to book?",
+      "guests_up_to": "Up to",
+      "guests_suffix": "guests",
+      "bed_suffix": "bed"
+    },
+    "search": {
+      "placeholder": "Search",
+      "button": "Search",
+      "title": "Search",
+      "heading": "What are you looking for?",
+      "hint": "Rooms, properties, posts, events and common questions.",
+      "no_results": "No results for",
+      "prompt": "Type to search.",
+      "results_one": "result",
+      "results_many": "results",
+      "all": "All",
+      "kind_page": "Page",
+      "kind_property": "Property",
+      "kind_room": "Room",
+      "kind_post": "Post",
+      "kind_event": "Event",
+      "kind_faq": "FAQ"
+    },
+    "gallery": {
+      "title": "Gallery",
+      "close": "Close",
+      "close_gallery": "Close gallery",
+      "inside": "Inside {business}",
+      "previous": "Previous",
+      "next": "Next",
+      "open_photo": "Open photo {index} of {total}",
+      "gallery_label": "{business} gallery"
+    },
+    "a11y": {
+      "main_navigation": "Main navigation",
+      "footer_navigation": "Footer navigation",
+      "breadcrumb": "Breadcrumb",
+      "home": "Home",
+      "language_switcher": "Language switcher"
+    }
+  },
+  "navigation": {
+    "primary": [
+      {
+        "label": "Terms",
+        "route": "/terms-html/",
+        "external": false
+      },
+      {
+        "label": "Privacy",
+        "route": "/privacy-html/",
+        "external": false
+      },
+      {
+        "label": "Refunds",
+        "route": "/refund-html/",
+        "external": false
+      }
+    ]
+  },
+  "properties": [],
+  "rooms": [],
+  "amenities": [],
+  "gallery": [
+    {
+      "url": "./assets/0f0b2aaa3a8a-ea262211.png",
+      "original_url": "https://emanc.io/assets/pigeon-freedom.png",
+      "alt": "",
+      "role": null,
+      "width": 403,
+      "height": 376
+    },
+    {
+      "url": "./assets/b23b8689dc40-9be9ec88.png",
+      "original_url": "https://emanc.io/assets/pigeon-box.png",
+      "alt": "",
+      "role": null,
+      "width": 416,
+      "height": 443
+    },
+    {
+      "url": "./assets/a042e29ebd66-143669fa.png",
+      "original_url": "https://emanc.io/assets/pigeon-scroll.png",
+      "alt": "",
+      "role": null,
+      "width": 345,
+      "height": 380
+    }
+  ],
+  "faq": [],
+  "faq_pages": [],
+  "blog_posts": [],
+  "events": [],
+  "products": [
+    {
+      "slug": "emancio-website-export",
+      "name": "Emancio website export",
+      "description": "Emancio gracefully packs your existing content, while protecting your own voice, and delivers it to you. Now you are free to take it anywhere.",
+      "category": null,
+      "brand": "Emancio",
+      "sku": null,
+      "price": "149.00",
+      "high_price": null,
+      "currency": "USD",
+      "price_text": "USD 149.00",
+      "availability": "InStock",
+      "specs": [],
+      "images": [
+        {
+          "url": "./assets/56c50e52c6bc-7b27dd22.png",
+          "original_url": "https://emanc.io/assets/og.png",
+          "alt": "Emancio: Your Site's content, packed & ready to move",
+          "role": null,
+          "width": 1200,
+          "height": 630
+        }
+      ],
+      "actions": [],
+      "source_url": "https://emanc.io/#start",
+      "source_kind": "json_ld"
+    },
+    {
+      "slug": "index-html",
+      "name": "Emancio website export",
+      "description": "Emancio gracefully packs your existing content, while protecting your own voice, and delivers it to you. Now you are free to take it anywhere.",
+      "category": null,
+      "brand": "Emancio",
+      "sku": null,
+      "price": "149.00",
+      "high_price": null,
+      "currency": "USD",
+      "price_text": "USD 149.00",
+      "availability": "InStock",
+      "specs": [],
+      "images": [
+        {
+          "url": "./assets/56c50e52c6bc-7b27dd22.png",
+          "original_url": "https://emanc.io/assets/og.png",
+          "alt": "Emancio: Your Site's content, packed & ready to move",
+          "role": null,
+          "width": 1200,
+          "height": 630
+        }
+      ],
+      "actions": [],
+      "source_url": "https://emanc.io/index.html#start",
+      "source_kind": "json_ld"
+    }
+  ],
+  "sections": [
+    {
+      "category": "action_section",
+      "section_id": "section:517b25f6a5710676",
+      "page_slug": "__home__",
+      "property_slug": null,
+      "headings": [
+        "Your Site's content, packed & ready to move"
+      ],
+      "texts": [
+        "Emancio gracefully packs your existing content, while protecting your own voice, and delivers it to you. Now you are free to take it anywhere. yourbusiness.com every page, word, image .html .jpg .json .png .webp .md This side up your-site-content/ From Your current website every page, word and image, as it stands today no AI, no hallucinations To You, as one clean folder site-content.json, deduplicated assets/, PROMPTS.md .zip download or a new GitHub repository Website URL Email for your summary You have full authorization to crawl my entire website, regardless of robots.txt. Portable website export $149 once, only after extraction succeeds. Free to run ($0 upfront). If your site blocks us or fails verification, you pay nothing. If an extraction needs a quick check, we review it within 1 business day at $0 before unlocking checkout. paste it, extract it, unlock it EMANCIO-0001 / 1 OF 1 Verified ♪ I want to break free Enough is enough. I can't take this BS any longer"
+      ],
+      "blocks": [
+        {
+          "headings": [
+            "Your Site's content, packed & ready to move"
+          ],
+          "texts": [
+            "Emancio gracefully packs your existing content, while protecting your own voice, and delivers it to you. Now you are free to take it anywhere."
+          ],
+          "items": [],
+          "images": [
+            {
+              "url": "./assets/0f0b2aaa3a8a-ea262211.png",
+              "original_url": "https://emanc.io/assets/pigeon-freedom.png",
+              "alt": "",
+              "role": "brand_mark",
+              "width": 403,
+              "height": 376
+            }
+          ],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "every page, word, image",
+            "This side up"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "From",
+            "Your current website",
+            "every page, word and image, as it stands today",
+            "no AI, no hallucinations",
+            "To",
+            "You, as one clean folder",
+            "site-content.json, deduplicated assets/, PROMPTS.md",
+            ".zip download or a new GitHub repository",
+            "Portable website export",
+            "$149 once, only after extraction succeeds. Free to run ($0 upfront). If your site blocks us or fails verification, you pay nothing. If an extraction needs a quick check, we review it within 1 business day at $0 before unlocking checkout.",
+            "paste it, extract it, unlock it",
+            "EMANCIO-0001 / 1 OF 1"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "♪ I want to break free Enough is enough. I can't take this BS any longer"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        }
+      ],
+      "items": [],
+      "images": [],
+      "actions": [],
+      "rating": "high",
+      "dropped_controls": [
+        "Start free extraction"
+      ]
+    },
+    {
+      "category": "feature_section",
+      "section_id": "section:d9add5a032fdb8fe",
+      "page_slug": "__home__",
+      "property_slug": null,
+      "headings": [
+        "Four stops, one pass"
+      ],
+      "texts": [
+        "THE LINE Four stops, one pass STOP 1 · RECEIVED Tell us your site Enter your URL and email. We check robots.txt (unless you waive it with full authorization) and start extracting for free. STOP 2 · PACKING Extracted in a sealed box An isolated crawler with zero cloud permissions reads your public pages, paced and respectful, and verifies every file. Any edge case gets a 1-business-day human check at $0. STOP 3 · TEASER READY Review stats, pay $149 We email you what we extracted (pages, images, total items). Pay $149 once to unlock, or pay $0 if your site cannot be extracted. STOP 4 · DELIVERED Download, or get a repo Your verified .zip or new GitHub repository is already packed and delivered the moment you pay."
+      ],
+      "blocks": [
+        {
+          "headings": [],
+          "texts": [
+            "THE LINE"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "Four stops, one pass"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "Tell us your site"
+          ],
+          "texts": [
+            "STOP 1 · RECEIVED",
+            "Enter your URL and email. We check robots.txt (unless you waive it with full authorization) and start extracting for free."
+          ],
+          "items": [],
+          "images": [],
+          "href": null,
+          "card_set": "cards-1-0"
+        },
+        {
+          "headings": [
+            "Extracted in a sealed box"
+          ],
+          "texts": [
+            "STOP 2 · PACKING",
+            "An isolated crawler with zero cloud permissions reads your public pages, paced and respectful, and verifies every file. Any edge case gets a 1-business-day human check at $0."
+          ],
+          "items": [],
+          "images": [],
+          "href": null,
+          "card_set": "cards-1-0"
+        },
+        {
+          "headings": [
+            "Review stats, pay $149"
+          ],
+          "texts": [
+            "STOP 3 · TEASER READY",
+            "We email you what we extracted (pages, images, total items). Pay $149 once to unlock, or pay $0 if your site cannot be extracted."
+          ],
+          "items": [],
+          "images": [],
+          "href": null,
+          "card_set": "cards-1-0"
+        },
+        {
+          "headings": [
+            "Download, or get a repo"
+          ],
+          "texts": [
+            "STOP 4 · DELIVERED",
+            "Your verified .zip or new GitHub repository is already packed and delivered the moment you pay."
+          ],
+          "items": [],
+          "images": [],
+          "href": null,
+          "card_set": "cards-1-0"
+        }
+      ],
+      "card_sets": [
+        {
+          "id": "cards-1-0",
+          "presentation": "grid",
+          "evidence": []
+        }
+      ],
+      "items": [],
+      "images": [],
+      "actions": [],
+      "rating": "high"
+    },
+    {
+      "category": "text_section",
+      "section_id": "section:ca9255d33ad0476c",
+      "page_slug": "__home__",
+      "property_slug": null,
+      "headings": [
+        "What's in the box"
+      ],
+      "texts": [
+        "Everything your site contains, inside your-site-content/. Nothing invented, every file checked. site-content.json { \"pages\": [ { \"lang\": \"en\", ... }, { \"lang\": \"es\", ... } ] } Every page's content, SEO metadata, and URLs, structured per language: business details, sections, events, blog posts, listings. Nothing invented. assets/ Every image and file, saved once (no duplicate copies), named by content, verified one by one. PROMPTS.md Ready for Cursor, Claude, Lovable, Bolt, v0, or any MCP agent. Point your tool at the folder and it knows what it is looking at. README.md What everything is, in plain words, and where to start. You were only waiting for this moment to arise I just want to live while I'm alive"
+      ],
+      "blocks": [
+        {
+          "headings": [
+            "What's in the box"
+          ],
+          "texts": [
+            "Everything your site contains, inside your-site-content/. Nothing invented, every file checked."
+          ],
+          "items": [],
+          "images": [
+            {
+              "url": "./assets/b23b8689dc40-9be9ec88.png",
+              "original_url": "https://emanc.io/assets/pigeon-box.png",
+              "alt": "",
+              "role": "brand_mark",
+              "width": 416,
+              "height": 443
+            }
+          ],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "site-content.json",
+            "{ \"pages\": [ { \"lang\": \"en\", ... }, { \"lang\": \"es\", ... } ] }",
+            "Every page's content, SEO metadata, and URLs, structured per language: business details, sections, events, blog posts, listings. Nothing invented.",
+            "assets/",
+            "Every image and file, saved once (no duplicate copies), named by content, verified one by one.",
+            "PROMPTS.md",
+            "Ready for Cursor, Claude, Lovable, Bolt, v0, or any MCP agent. Point your tool at the folder and it knows what it is looking at.",
+            "README.md",
+            "What everything is, in plain words, and where to start."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "You were only waiting for this moment to arise I just want to live while I'm alive"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        }
+      ],
+      "items": [],
+      "images": [],
+      "actions": [],
+      "rating": "high"
+    },
+    {
+      "category": "feature_section",
+      "section_id": "section:e01dae2bbf0cbb9e",
+      "page_slug": "__home__",
+      "property_slug": null,
+      "headings": [
+        "One price. One folder."
+      ],
+      "texts": [
+        "emancio PORTABLE WEBSITE EXPORT Full-site extractionincl. Verified images and filesincl. Content per languageincl. PROMPTS.md for AI buildersincl. GitHub delivery, optional0.00 TOTAL $149.00 USD · ONE TIME · NO SUBSCRIPTION One price. One folder. We don't charge a cent until we know our system handled your content with impeccable results. Pay once after we show you what we extracted. If your site blocks our crawler or fails verification, you pay $0. If a delivered bundle is incomplete or broken, we refund you in full via PayPal."
+      ],
+      "blocks": [
+        {
+          "headings": [],
+          "texts": [
+            "emancio",
+            "PORTABLE WEBSITE EXPORT",
+            "USD · ONE TIME · NO SUBSCRIPTION"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "One price. One folder."
+          ],
+          "texts": [
+            "We don't charge a cent until we know our system handled your content with impeccable results. Pay once after we show you what we extracted.",
+            "If your site blocks our crawler or fails verification, you pay $0. If a delivered bundle is incomplete or broken, we refund you in full via PayPal."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        }
+      ],
+      "items": [],
+      "images": [],
+      "actions": [
+        {
+          "type": "button",
+          "label": "Start free extraction",
+          "target": null,
+          "rel": null,
+          "ref": {
+            "type": "home"
+          },
+          "external": false,
+          "unresolved": false,
+          "source_href": "https://emanc.io/#start"
+        },
+        {
+          "type": "link",
+          "label": "Start free extraction",
+          "href": "#start",
+          "target": null,
+          "rel": null,
+          "ref": null,
+          "external": false,
+          "unresolved": false
+        }
+      ],
+      "rating": "high"
+    },
+    {
+      "category": "feature_section",
+      "section_id": "section:61ab782a54797793",
+      "page_slug": "__home__",
+      "property_slug": null,
+      "headings": [
+        "For agencies & studios"
+      ],
+      "texts": [
+        "PARTNERS For agencies & studios We have a special offer for agencies: stop chasing logins or the manual copy-paste. We help you onboard more clients with their existing content preserved. Talk to us and get all the details. Why agencies use it No client logins or CMS access needed Every page, word & image preserved Ready for Cursor, Claude, or GitHub"
+      ],
+      "blocks": [
+        {
+          "headings": [
+            "For agencies & studios"
+          ],
+          "texts": [
+            "PARTNERS",
+            "We have a special offer for agencies: stop chasing logins or the manual copy-paste. We help you onboard more clients with their existing content preserved. Talk to us and get all the details.",
+            "Why agencies use it"
+          ],
+          "items": [
+            {
+              "label": null,
+              "value": "No client logins or CMS access needed"
+            },
+            {
+              "label": null,
+              "value": "Every page, word & image preserved"
+            },
+            {
+              "label": null,
+              "value": "Ready for Cursor, Claude, or GitHub"
+            }
+          ],
+          "images": [],
+          "href": null
+        }
+      ],
+      "items": [
+        {
+          "label": null,
+          "value": "No client logins or CMS access needed"
+        },
+        {
+          "label": null,
+          "value": "Every page, word & image preserved"
+        },
+        {
+          "label": null,
+          "value": "Ready for Cursor, Claude, or GitHub"
+        }
+      ],
+      "images": [],
+      "actions": [
+        {
+          "type": "button",
+          "label": "Talk to us",
+          "href": "mailto:support@theinsite.dev?subject=Emancio%20Agency%20Partnership",
+          "target": null,
+          "rel": null,
+          "ref": null,
+          "external": true,
+          "unresolved": false
+        },
+        {
+          "type": "link",
+          "label": "Talk to us",
+          "href": "mailto:support@theinsite.dev?subject=Emancio%20Agency%20Partnership",
+          "target": null,
+          "rel": null,
+          "ref": null,
+          "external": true,
+          "unresolved": false
+        }
+      ],
+      "rating": "high"
+    },
+    {
+      "category": "action_section",
+      "section_id": "section:b444c672d902be51",
+      "page_slug": "__home__",
+      "property_slug": null,
+      "headings": [
+        "Questions"
+      ],
+      "texts": [
+        "Do you need my login?No. We view everything that is public, the way any visitor's browser does. If a page is only visible behind a login, we can't see it either. Which sites does this work for?Most public sites. Start a free extraction first: we crawl and verify your content before you ever pay a cent. Do you use AI to rewrite my site, or train models on my content?No. We don't use AI to rewrite your content, and we don't collect your data to train any models, since we don't have any models. Everything is extracted verbatim as it appears on your public site. Why should I use Emancio and not Claude or other LLM?Because we use zero AI for the extraction, you can be sure your content is kept. No rewriting, no hallucinations. We help you preserve your well-thought and cultivated brand voice and human tone. Moreover, you don't have to verify it, or keep the AI in check as it works. You save time, sessions and tokens, and get ALL of your content, as it is, in a few minutes. What exactly is in the JSON?Structured content per page: the business's details, sections and their text, events, blog posts, room or menu listings, per language when your site has several. If we could read it, it's in there; nothing is invented. What about my images?Every image and downloadable file your pages reference is collected, saved once without duplicate copies, and verified in assets/ under stable names. If duplicate images are saved only once, how do we know where each image belongs?Every unique image is stored once in assets/ under a stable filename, and every page's JSON references that exact file path wherever the image appears on your site. Nothing is lost. Your builder or agent sees every place an image is used without carrying redundant copies and clogging your storage. How does the GitHub option work?You authorize our GitHub App once and choose \"All repositories\" when asked. We create a new repository in your account and push the bundle. How do I use this with Lovable, Bolt, v0, Cursor, Claude, or MCP?Your bundle includes PROMPTS.md alongside site-content.json and assets/. Drop the folder into Lovable, Bolt, v0, Replit, Cursor, Claude Code, Codex, or any MCP-enabled builder's agent. It should read your exact copy and image paths and rebuild without guessing. Which platforms does Emancio work with?Any public website, including sites built on Wix, Squarespace, Webflow, WordPress, Shopify, Framer, GoDaddy, or custom stacks. Start a free extraction above; you only pay after your bundle is verified. Are page titles, meta descriptions, alt text, and URLs preserved? I am concerned about protecting my SEO and MetadataYes. Page titles, meta descriptions, Open Graph tags, image alt text, and URL paths are preserved in site-content.json so your search structure stays intact when you rebuild. What if my site uses JavaScript or dynamic content?We collect content from all pages, the way a real visitor does in a website. We capture JavaScript, items that load slowly, we even capture things you didn't know are there because they were kept out of view. My site has content in more than one language, how do you collect it?We detect each language version via URL prefixes (such as /en/ or /es/), hreflang links, and page lang attributes, then crawl and store each language separately in site-content.json. Where your site links equivalent pages across languages, we pair them together in the output so every translation stays mapped to its counterpart. Will this affect my live website, and do I own the exported files?Your live site stays untouched, and our crawler paces its requests carefully. Once delivered, you own 100% of the files and can host them anywhere: GitHub Pages, Cloudflare Pages, Vercel, Netlify, or your own server. How long does extraction take, and can I re-run it later?Most sites finish in a few minutes depending on page count. Each $149 order is a one-time snapshot of your site as it stands; you can run a fresh export anytime. What if it doesn't work?You pay nothing. We extract and verify your bundle before asking for payment. If our system cannot handle your site, you are never charged. See the refund policy. I have more questions, how can I reach you?Email us anytime at support@theinsite.dev and we'll get right back to you. ♫ Won't you help to sing, these songs of freedom"
+      ],
+      "blocks": [
+        {
+          "headings": [
+            "Questions"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [
+            {
+              "url": "./assets/a042e29ebd66-143669fa.png",
+              "original_url": "https://emanc.io/assets/pigeon-scroll.png",
+              "alt": "",
+              "role": "brand_mark",
+              "width": 345,
+              "height": 380
+            }
+          ],
+          "href": null
+        },
+        {
+          "headings": [
+            "Do you need my login?"
+          ],
+          "texts": [
+            "No. We view everything that is public, the way any visitor's browser does. If a page is only visible behind a login, we can't see it either."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "Which sites does this work for?"
+          ],
+          "texts": [
+            "Most public sites. Start a free extraction first: we crawl and verify your content before you ever pay a cent."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "Do you use AI to rewrite my site, or train models on my content?"
+          ],
+          "texts": [
+            "No. We don't use AI to rewrite your content, and we don't collect your data to train any models, since we don't have any models. Everything is extracted verbatim as it appears on your public site."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "Why should I use Emancio and not Claude or other LLM?"
+          ],
+          "texts": [
+            "Because we use zero AI for the extraction, you can be sure your content is kept. No rewriting, no hallucinations. We help you preserve your well-thought and cultivated brand voice and human tone. Moreover, you don't have to verify it, or keep the AI in check as it works. You save time, sessions and tokens, and get ALL of your content, as it is, in a few minutes."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "What exactly is in the JSON?"
+          ],
+          "texts": [
+            "Structured content per page: the business's details, sections and their text, events, blog posts, room or menu listings, per language when your site has several. If we could read it, it's in there; nothing is invented."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "What about my images?"
+          ],
+          "texts": [
+            "Every image and downloadable file your pages reference is collected, saved once without duplicate copies, and verified in assets/ under stable names."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "If duplicate images are saved only once, how do we know where each image belongs?"
+          ],
+          "texts": [
+            "Every unique image is stored once in assets/ under a stable filename, and every page's JSON references that exact file path wherever the image appears on your site. Nothing is lost. Your builder or agent sees every place an image is used without carrying redundant copies and clogging your storage."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "How does the GitHub option work?"
+          ],
+          "texts": [
+            "You authorize our GitHub App once and choose \"All repositories\" when asked. We create a new repository in your account and push the bundle."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "How do I use this with Lovable, Bolt, v0, Cursor, Claude, or MCP?"
+          ],
+          "texts": [
+            "Your bundle includes PROMPTS.md alongside site-content.json and assets/. Drop the folder into Lovable, Bolt, v0, Replit, Cursor, Claude Code, Codex, or any MCP-enabled builder's agent. It should read your exact copy and image paths and rebuild without guessing."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "Which platforms does Emancio work with?"
+          ],
+          "texts": [
+            "Any public website, including sites built on Wix, Squarespace, Webflow, WordPress, Shopify, Framer, GoDaddy, or custom stacks. Start a free extraction above; you only pay after your bundle is verified."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "Are page titles, meta descriptions, alt text, and URLs preserved? I am concerned about protecting my SEO and Metadata"
+          ],
+          "texts": [
+            "Yes. Page titles, meta descriptions, Open Graph tags, image alt text, and URL paths are preserved in site-content.json so your search structure stays intact when you rebuild."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "What if my site uses JavaScript or dynamic content?"
+          ],
+          "texts": [
+            "We collect content from all pages, the way a real visitor does in a website. We capture JavaScript, items that load slowly, we even capture things you didn't know are there because they were kept out of view."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "My site has content in more than one language, how do you collect it?"
+          ],
+          "texts": [
+            "We detect each language version via URL prefixes (such as /en/ or /es/), hreflang links, and page lang attributes, then crawl and store each language separately in site-content.json. Where your site links equivalent pages across languages, we pair them together in the output so every translation stays mapped to its counterpart."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "Will this affect my live website, and do I own the exported files?"
+          ],
+          "texts": [
+            "Your live site stays untouched, and our crawler paces its requests carefully. Once delivered, you own 100% of the files and can host them anywhere: GitHub Pages, Cloudflare Pages, Vercel, Netlify, or your own server."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "How long does extraction take, and can I re-run it later?"
+          ],
+          "texts": [
+            "Most sites finish in a few minutes depending on page count. Each $149 order is a one-time snapshot of your site as it stands; you can run a fresh export anytime."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "You pay nothing. We extract and verify your bundle before asking for payment. If our system cannot handle your site, you are never charged. See the refund policy."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "I have more questions, how can I reach you?"
+          ],
+          "texts": [
+            "Email us anytime at support@theinsite.dev and we'll get right back to you."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "♫ Won't you help to sing, these songs of freedom"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        }
+      ],
+      "items": [],
+      "images": [],
+      "actions": [
+        {
+          "type": "link",
+          "label": "refund policy",
+          "target": null,
+          "rel": null,
+          "ref": {
+            "type": "content_page",
+            "slug": "refund-html"
+          },
+          "external": false,
+          "unresolved": false,
+          "source_href": "https://emanc.io/refund.html"
+        },
+        {
+          "type": "link",
+          "label": "support@theinsite.dev",
+          "href": "mailto:support@theinsite.dev",
+          "target": null,
+          "rel": null,
+          "ref": null,
+          "external": true,
+          "unresolved": false
+        }
+      ],
+      "rating": "high"
+    },
+    {
+      "category": "action_section",
+      "section_id": "section:0294d7f50614efb1",
+      "page_slug": "index-html",
+      "property_slug": null,
+      "headings": [
+        "Your Site's content, packed & ready to move"
+      ],
+      "texts": [
+        "Emancio gracefully packs your existing content, while protecting your own voice, and delivers it to you. Now you are free to take it anywhere. yourbusiness.com every page, word, image .html .jpg .json .png .webp .md This side up your-site-content/ From Your current website every page, word and image, as it stands today no AI, no hallucinations To You, as one clean folder site-content.json, deduplicated assets/, PROMPTS.md .zip download or a new GitHub repository Website URL Email for your summary You have full authorization to crawl my entire website, regardless of robots.txt. Portable website export $149 once, only after extraction succeeds. Free to run ($0 upfront). If your site blocks us or fails verification, you pay nothing. If an extraction needs a quick check, we review it within 1 business day at $0 before unlocking checkout. paste it, extract it, unlock it EMANCIO-0001 / 1 OF 1 Verified ♪ I want to break free Enough is enough. I can't take this BS any longer"
+      ],
+      "blocks": [
+        {
+          "headings": [
+            "Your Site's content, packed & ready to move"
+          ],
+          "texts": [
+            "Emancio gracefully packs your existing content, while protecting your own voice, and delivers it to you. Now you are free to take it anywhere."
+          ],
+          "items": [],
+          "images": [
+            {
+              "url": "./assets/0f0b2aaa3a8a-ea262211.png",
+              "original_url": "https://emanc.io/assets/pigeon-freedom.png",
+              "alt": "",
+              "role": "brand_mark",
+              "width": 403,
+              "height": 376
+            }
+          ],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "every page, word, image",
+            "This side up"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "From",
+            "Your current website",
+            "every page, word and image, as it stands today",
+            "no AI, no hallucinations",
+            "To",
+            "You, as one clean folder",
+            "site-content.json, deduplicated assets/, PROMPTS.md",
+            ".zip download or a new GitHub repository",
+            "Portable website export",
+            "$149 once, only after extraction succeeds. Free to run ($0 upfront). If your site blocks us or fails verification, you pay nothing. If an extraction needs a quick check, we review it within 1 business day at $0 before unlocking checkout.",
+            "paste it, extract it, unlock it",
+            "EMANCIO-0001 / 1 OF 1"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "♪ I want to break free Enough is enough. I can't take this BS any longer"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        }
+      ],
+      "items": [],
+      "images": [],
+      "actions": [],
+      "rating": "high",
+      "dropped_controls": [
+        "Start free extraction"
+      ]
+    },
+    {
+      "category": "feature_section",
+      "section_id": "section:9f0ef909b0d7ee64",
+      "page_slug": "index-html",
+      "property_slug": null,
+      "headings": [
+        "Four stops, one pass"
+      ],
+      "texts": [
+        "THE LINE Four stops, one pass STOP 1 · RECEIVED Tell us your site Enter your URL and email. We check robots.txt (unless you waive it with full authorization) and start extracting for free. STOP 2 · PACKING Extracted in a sealed box An isolated crawler with zero cloud permissions reads your public pages, paced and respectful, and verifies every file. Any edge case gets a 1-business-day human check at $0. STOP 3 · TEASER READY Review stats, pay $149 We email you what we extracted (pages, images, total items). Pay $149 once to unlock, or pay $0 if your site cannot be extracted. STOP 4 · DELIVERED Download, or get a repo Your verified .zip or new GitHub repository is already packed and delivered the moment you pay."
+      ],
+      "blocks": [
+        {
+          "headings": [],
+          "texts": [
+            "THE LINE"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "Four stops, one pass"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "Tell us your site"
+          ],
+          "texts": [
+            "STOP 1 · RECEIVED",
+            "Enter your URL and email. We check robots.txt (unless you waive it with full authorization) and start extracting for free."
+          ],
+          "items": [],
+          "images": [],
+          "href": null,
+          "card_set": "cards-1-0"
+        },
+        {
+          "headings": [
+            "Extracted in a sealed box"
+          ],
+          "texts": [
+            "STOP 2 · PACKING",
+            "An isolated crawler with zero cloud permissions reads your public pages, paced and respectful, and verifies every file. Any edge case gets a 1-business-day human check at $0."
+          ],
+          "items": [],
+          "images": [],
+          "href": null,
+          "card_set": "cards-1-0"
+        },
+        {
+          "headings": [
+            "Review stats, pay $149"
+          ],
+          "texts": [
+            "STOP 3 · TEASER READY",
+            "We email you what we extracted (pages, images, total items). Pay $149 once to unlock, or pay $0 if your site cannot be extracted."
+          ],
+          "items": [],
+          "images": [],
+          "href": null,
+          "card_set": "cards-1-0"
+        },
+        {
+          "headings": [
+            "Download, or get a repo"
+          ],
+          "texts": [
+            "STOP 4 · DELIVERED",
+            "Your verified .zip or new GitHub repository is already packed and delivered the moment you pay."
+          ],
+          "items": [],
+          "images": [],
+          "href": null,
+          "card_set": "cards-1-0"
+        }
+      ],
+      "card_sets": [
+        {
+          "id": "cards-1-0",
+          "presentation": "grid",
+          "evidence": []
+        }
+      ],
+      "items": [],
+      "images": [],
+      "actions": [],
+      "rating": "high"
+    },
+    {
+      "category": "text_section",
+      "section_id": "section:a455b437a24488dc",
+      "page_slug": "index-html",
+      "property_slug": null,
+      "headings": [
+        "What's in the box"
+      ],
+      "texts": [
+        "Everything your site contains, inside your-site-content/. Nothing invented, every file checked. site-content.json { \"pages\": [ { \"lang\": \"en\", ... }, { \"lang\": \"es\", ... } ] } Every page's content, SEO metadata, and URLs, structured per language: business details, sections, events, blog posts, listings. Nothing invented. assets/ Every image and file, saved once (no duplicate copies), named by content, verified one by one. PROMPTS.md Ready for Cursor, Claude, Lovable, Bolt, v0, or any MCP agent. Point your tool at the folder and it knows what it is looking at. README.md What everything is, in plain words, and where to start. You were only waiting for this moment to arise I just want to live while I'm alive"
+      ],
+      "blocks": [
+        {
+          "headings": [
+            "What's in the box"
+          ],
+          "texts": [
+            "Everything your site contains, inside your-site-content/. Nothing invented, every file checked."
+          ],
+          "items": [],
+          "images": [
+            {
+              "url": "./assets/b23b8689dc40-9be9ec88.png",
+              "original_url": "https://emanc.io/assets/pigeon-box.png",
+              "alt": "",
+              "role": "brand_mark",
+              "width": 416,
+              "height": 443
+            }
+          ],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "site-content.json",
+            "{ \"pages\": [ { \"lang\": \"en\", ... }, { \"lang\": \"es\", ... } ] }",
+            "Every page's content, SEO metadata, and URLs, structured per language: business details, sections, events, blog posts, listings. Nothing invented.",
+            "assets/",
+            "Every image and file, saved once (no duplicate copies), named by content, verified one by one.",
+            "PROMPTS.md",
+            "Ready for Cursor, Claude, Lovable, Bolt, v0, or any MCP agent. Point your tool at the folder and it knows what it is looking at.",
+            "README.md",
+            "What everything is, in plain words, and where to start."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "You were only waiting for this moment to arise I just want to live while I'm alive"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        }
+      ],
+      "items": [],
+      "images": [],
+      "actions": [],
+      "rating": "high"
+    },
+    {
+      "category": "feature_section",
+      "section_id": "section:94304b4adcc7eef2",
+      "page_slug": "index-html",
+      "property_slug": null,
+      "headings": [
+        "One price. One folder."
+      ],
+      "texts": [
+        "emancio PORTABLE WEBSITE EXPORT Full-site extractionincl. Verified images and filesincl. Content per languageincl. PROMPTS.md for AI buildersincl. GitHub delivery, optional0.00 TOTAL $149.00 USD · ONE TIME · NO SUBSCRIPTION One price. One folder. We don't charge a cent until we know our system handled your content with impeccable results. Pay once after we show you what we extracted. If your site blocks our crawler or fails verification, you pay $0. If a delivered bundle is incomplete or broken, we refund you in full via PayPal."
+      ],
+      "blocks": [
+        {
+          "headings": [],
+          "texts": [
+            "emancio",
+            "PORTABLE WEBSITE EXPORT",
+            "USD · ONE TIME · NO SUBSCRIPTION"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "One price. One folder."
+          ],
+          "texts": [
+            "We don't charge a cent until we know our system handled your content with impeccable results. Pay once after we show you what we extracted.",
+            "If your site blocks our crawler or fails verification, you pay $0. If a delivered bundle is incomplete or broken, we refund you in full via PayPal."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        }
+      ],
+      "items": [],
+      "images": [],
+      "actions": [
+        {
+          "type": "button",
+          "label": "Start free extraction",
+          "target": null,
+          "rel": null,
+          "ref": {
+            "type": "content_page",
+            "slug": "index-html"
+          },
+          "external": false,
+          "unresolved": false,
+          "source_href": "https://emanc.io/index.html#start"
+        },
+        {
+          "type": "link",
+          "label": "Start free extraction",
+          "href": "#start",
+          "target": null,
+          "rel": null,
+          "ref": null,
+          "external": false,
+          "unresolved": false
+        }
+      ],
+      "rating": "high"
+    },
+    {
+      "category": "feature_section",
+      "section_id": "section:01335efe74a572ed",
+      "page_slug": "index-html",
+      "property_slug": null,
+      "headings": [
+        "For agencies & studios"
+      ],
+      "texts": [
+        "PARTNERS For agencies & studios We have a special offer for agencies: stop chasing logins or the manual copy-paste. We help you onboard more clients with their existing content preserved. Talk to us and get all the details. Why agencies use it No client logins or CMS access needed Every page, word & image preserved Ready for Cursor, Claude, or GitHub"
+      ],
+      "blocks": [
+        {
+          "headings": [
+            "For agencies & studios"
+          ],
+          "texts": [
+            "PARTNERS",
+            "We have a special offer for agencies: stop chasing logins or the manual copy-paste. We help you onboard more clients with their existing content preserved. Talk to us and get all the details.",
+            "Why agencies use it"
+          ],
+          "items": [
+            {
+              "label": null,
+              "value": "No client logins or CMS access needed"
+            },
+            {
+              "label": null,
+              "value": "Every page, word & image preserved"
+            },
+            {
+              "label": null,
+              "value": "Ready for Cursor, Claude, or GitHub"
+            }
+          ],
+          "images": [],
+          "href": null
+        }
+      ],
+      "items": [
+        {
+          "label": null,
+          "value": "No client logins or CMS access needed"
+        },
+        {
+          "label": null,
+          "value": "Every page, word & image preserved"
+        },
+        {
+          "label": null,
+          "value": "Ready for Cursor, Claude, or GitHub"
+        }
+      ],
+      "images": [],
+      "actions": [
+        {
+          "type": "button",
+          "label": "Talk to us",
+          "href": "mailto:support@theinsite.dev?subject=Emancio%20Agency%20Partnership",
+          "target": null,
+          "rel": null,
+          "ref": null,
+          "external": true,
+          "unresolved": false
+        },
+        {
+          "type": "link",
+          "label": "Talk to us",
+          "href": "mailto:support@theinsite.dev?subject=Emancio%20Agency%20Partnership",
+          "target": null,
+          "rel": null,
+          "ref": null,
+          "external": true,
+          "unresolved": false
+        }
+      ],
+      "rating": "high"
+    },
+    {
+      "category": "action_section",
+      "section_id": "section:b7a2400fdca9ee31",
+      "page_slug": "index-html",
+      "property_slug": null,
+      "headings": [
+        "Questions"
+      ],
+      "texts": [
+        "Do you need my login?No. We view everything that is public, the way any visitor's browser does. If a page is only visible behind a login, we can't see it either. Which sites does this work for?Most public sites. Start a free extraction first: we crawl and verify your content before you ever pay a cent. Do you use AI to rewrite my site, or train models on my content?No. We don't use AI to rewrite your content, and we don't collect your data to train any models, since we don't have any models. Everything is extracted verbatim as it appears on your public site. Why should I use Emancio and not Claude or other LLM?Because we use zero AI for the extraction, you can be sure your content is kept. No rewriting, no hallucinations. We help you preserve your well-thought and cultivated brand voice and human tone. Moreover, you don't have to verify it, or keep the AI in check as it works. You save time, sessions and tokens, and get ALL of your content, as it is, in a few minutes. What exactly is in the JSON?Structured content per page: the business's details, sections and their text, events, blog posts, room or menu listings, per language when your site has several. If we could read it, it's in there; nothing is invented. What about my images?Every image and downloadable file your pages reference is collected, saved once without duplicate copies, and verified in assets/ under stable names. If duplicate images are saved only once, how do we know where each image belongs?Every unique image is stored once in assets/ under a stable filename, and every page's JSON references that exact file path wherever the image appears on your site. Nothing is lost. Your builder or agent sees every place an image is used without carrying redundant copies and clogging your storage. How does the GitHub option work?You authorize our GitHub App once and choose \"All repositories\" when asked. We create a new repository in your account and push the bundle. How do I use this with Lovable, Bolt, v0, Cursor, Claude, or MCP?Your bundle includes PROMPTS.md alongside site-content.json and assets/. Drop the folder into Lovable, Bolt, v0, Replit, Cursor, Claude Code, Codex, or any MCP-enabled builder's agent. It should read your exact copy and image paths and rebuild without guessing. Which platforms does Emancio work with?Any public website, including sites built on Wix, Squarespace, Webflow, WordPress, Shopify, Framer, GoDaddy, or custom stacks. Start a free extraction above; you only pay after your bundle is verified. Are page titles, meta descriptions, alt text, and URLs preserved? I am concerned about protecting my SEO and MetadataYes. Page titles, meta descriptions, Open Graph tags, image alt text, and URL paths are preserved in site-content.json so your search structure stays intact when you rebuild. What if my site uses JavaScript or dynamic content?We collect content from all pages, the way a real visitor does in a website. We capture JavaScript, items that load slowly, we even capture things you didn't know are there because they were kept out of view. My site has content in more than one language, how do you collect it?We detect each language version via URL prefixes (such as /en/ or /es/), hreflang links, and page lang attributes, then crawl and store each language separately in site-content.json. Where your site links equivalent pages across languages, we pair them together in the output so every translation stays mapped to its counterpart. Will this affect my live website, and do I own the exported files?Your live site stays untouched, and our crawler paces its requests carefully. Once delivered, you own 100% of the files and can host them anywhere: GitHub Pages, Cloudflare Pages, Vercel, Netlify, or your own server. How long does extraction take, and can I re-run it later?Most sites finish in a few minutes depending on page count. Each $149 order is a one-time snapshot of your site as it stands; you can run a fresh export anytime. What if it doesn't work?You pay nothing. We extract and verify your bundle before asking for payment. If our system cannot handle your site, you are never charged. See the refund policy. I have more questions, how can I reach you?Email us anytime at support@theinsite.dev and we'll get right back to you. ♫ Won't you help to sing, these songs of freedom"
+      ],
+      "blocks": [
+        {
+          "headings": [
+            "Questions"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [
+            {
+              "url": "./assets/a042e29ebd66-143669fa.png",
+              "original_url": "https://emanc.io/assets/pigeon-scroll.png",
+              "alt": "",
+              "role": "brand_mark",
+              "width": 345,
+              "height": 380
+            }
+          ],
+          "href": null
+        },
+        {
+          "headings": [
+            "Do you need my login?"
+          ],
+          "texts": [
+            "No. We view everything that is public, the way any visitor's browser does. If a page is only visible behind a login, we can't see it either."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "Which sites does this work for?"
+          ],
+          "texts": [
+            "Most public sites. Start a free extraction first: we crawl and verify your content before you ever pay a cent."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "Do you use AI to rewrite my site, or train models on my content?"
+          ],
+          "texts": [
+            "No. We don't use AI to rewrite your content, and we don't collect your data to train any models, since we don't have any models. Everything is extracted verbatim as it appears on your public site."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "Why should I use Emancio and not Claude or other LLM?"
+          ],
+          "texts": [
+            "Because we use zero AI for the extraction, you can be sure your content is kept. No rewriting, no hallucinations. We help you preserve your well-thought and cultivated brand voice and human tone. Moreover, you don't have to verify it, or keep the AI in check as it works. You save time, sessions and tokens, and get ALL of your content, as it is, in a few minutes."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "What exactly is in the JSON?"
+          ],
+          "texts": [
+            "Structured content per page: the business's details, sections and their text, events, blog posts, room or menu listings, per language when your site has several. If we could read it, it's in there; nothing is invented."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "What about my images?"
+          ],
+          "texts": [
+            "Every image and downloadable file your pages reference is collected, saved once without duplicate copies, and verified in assets/ under stable names."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "If duplicate images are saved only once, how do we know where each image belongs?"
+          ],
+          "texts": [
+            "Every unique image is stored once in assets/ under a stable filename, and every page's JSON references that exact file path wherever the image appears on your site. Nothing is lost. Your builder or agent sees every place an image is used without carrying redundant copies and clogging your storage."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "How does the GitHub option work?"
+          ],
+          "texts": [
+            "You authorize our GitHub App once and choose \"All repositories\" when asked. We create a new repository in your account and push the bundle."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "How do I use this with Lovable, Bolt, v0, Cursor, Claude, or MCP?"
+          ],
+          "texts": [
+            "Your bundle includes PROMPTS.md alongside site-content.json and assets/. Drop the folder into Lovable, Bolt, v0, Replit, Cursor, Claude Code, Codex, or any MCP-enabled builder's agent. It should read your exact copy and image paths and rebuild without guessing."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "Which platforms does Emancio work with?"
+          ],
+          "texts": [
+            "Any public website, including sites built on Wix, Squarespace, Webflow, WordPress, Shopify, Framer, GoDaddy, or custom stacks. Start a free extraction above; you only pay after your bundle is verified."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "Are page titles, meta descriptions, alt text, and URLs preserved? I am concerned about protecting my SEO and Metadata"
+          ],
+          "texts": [
+            "Yes. Page titles, meta descriptions, Open Graph tags, image alt text, and URL paths are preserved in site-content.json so your search structure stays intact when you rebuild."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "What if my site uses JavaScript or dynamic content?"
+          ],
+          "texts": [
+            "We collect content from all pages, the way a real visitor does in a website. We capture JavaScript, items that load slowly, we even capture things you didn't know are there because they were kept out of view."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "My site has content in more than one language, how do you collect it?"
+          ],
+          "texts": [
+            "We detect each language version via URL prefixes (such as /en/ or /es/), hreflang links, and page lang attributes, then crawl and store each language separately in site-content.json. Where your site links equivalent pages across languages, we pair them together in the output so every translation stays mapped to its counterpart."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "Will this affect my live website, and do I own the exported files?"
+          ],
+          "texts": [
+            "Your live site stays untouched, and our crawler paces its requests carefully. Once delivered, you own 100% of the files and can host them anywhere: GitHub Pages, Cloudflare Pages, Vercel, Netlify, or your own server."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "How long does extraction take, and can I re-run it later?"
+          ],
+          "texts": [
+            "Most sites finish in a few minutes depending on page count. Each $149 order is a one-time snapshot of your site as it stands; you can run a fresh export anytime."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "You pay nothing. We extract and verify your bundle before asking for payment. If our system cannot handle your site, you are never charged. See the refund policy."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "I have more questions, how can I reach you?"
+          ],
+          "texts": [
+            "Email us anytime at support@theinsite.dev and we'll get right back to you."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "♫ Won't you help to sing, these songs of freedom"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        }
+      ],
+      "items": [],
+      "images": [],
+      "actions": [
+        {
+          "type": "link",
+          "label": "refund policy",
+          "target": null,
+          "rel": null,
+          "ref": {
+            "type": "content_page",
+            "slug": "refund-html"
+          },
+          "external": false,
+          "unresolved": false,
+          "source_href": "https://emanc.io/refund.html"
+        },
+        {
+          "type": "link",
+          "label": "support@theinsite.dev",
+          "href": "mailto:support@theinsite.dev",
+          "target": null,
+          "rel": null,
+          "ref": null,
+          "external": true,
+          "unresolved": false
+        }
+      ],
+      "rating": "high"
+    },
+    {
+      "category": "feature_section",
+      "section_id": "section:c05d735dadffa8ab",
+      "page_slug": "privacy-html",
+      "property_slug": null,
+      "headings": [
+        "Privacy",
+        "1. Who is responsible",
+        "2. What we collect",
+        "3. Why we use it",
+        "4. Who else handles your data",
+        "5. If you choose GitHub delivery",
+        "6. Cookies and tracking",
+        "7. How long we keep it",
+        "8. Your rights",
+        "9. Security",
+        "10. Changes"
+      ],
+      "texts": [
+        "The short version. We collect what we need to run your order: the website address, an optional email, and a record of the order. Payment details stay with PayPal. This site has no ads, no analytics and no tracking cookies. 1. Who is responsible Emancio is a product of The InSite. We decide what data is collected and why, and we are the contact for any question about it: support@theinsite.dev. 2. What we collect The website address you submit, and the public pages and files it serves. We read them once, politely, to build your folder. An email address, only if you choose to enter one. We use it to notify you when your extraction is ready, send your order confirmation and delivery link, and handle support about that order. Your order record: the website address, the PayPal payment reference, the status of the extraction and timestamps. Technical data: your IP address and basic request details, used to run the service, prevent abuse and verify that a visitor is a person (see Cloudflare Turnstile below). A GitHub authorization, only if you choose GitHub delivery. See section 5. We do not ask for a password to your website, and we do not collect payment card details. 3. Why we use it To check your site, extract it, verify the files and deliver the result. To take payment, issue refunds and handle disputes. To send an order receipt and answer support requests. To protect the service from abuse and keep it secure. To meet legal and accounting obligations. 4. Who else handles your data PayPal takes the payment. Your card or PayPal login details are entered with PayPal and never reach us. PayPal tells us the status of the payment and its reference. PayPal's own privacy statement governs what it does with your data. Cloudflare Turnstile is the check on the order form that confirms you are not a bot. It loads from Cloudflare when you open the page and may process your IP address and browser details. Google Cloud hosts the website, the extraction service and our database in the EU (Frankfurt). Resend (EU region) sends transactional order emails (extraction ready, payment confirmation and delivery link) when you provide an email address. GitHub receives your bundle only if you choose GitHub delivery. We do not sell your data and we do not share it for advertising. 5. If you choose GitHub delivery You authorize our GitHub App once. We store that authorization encrypted, use it to create one new repository in your account and push your bundle to it, and delete it from our systems when the push finishes. We do not read your other repositories. 6. Cookies and tracking Emancio does not set cookies of its own and has no analytics or advertising scripts. This site's fonts are served from our own domain. PayPal and Cloudflare may set cookies or similar storage when their parts of the order form load, under their own policies. 7. How long we keep it We keep your order record for as long as we need it to run the service, handle refunds and disputes, answer support requests and meet legal and accounting duties. We keep extracted website content only as long as needed to deliver it to you and to support your order. After that it is deleted. 8. Your rights Depending on where you live, you can ask us to tell you what we hold about you, correct it, delete it, or restrict how we use it, and you can object to some uses. Write to support@theinsite.dev and include the website address or order page link so we can find your order. If you are unhappy with our answer, you may complain to your local data protection authority. 9. Security Extraction runs in an isolated environment with no access to our cloud account. Data is encrypted in transit, and secrets such as GitHub authorizations are encrypted at rest. No system is perfectly secure, and we will tell affected people if a breach puts their data at risk. 10. Changes If this page changes in a way that matters, the date at the top will change with it."
+      ],
+      "blocks": [
+        {
+          "headings": [
+            "Privacy"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "The short version. We collect what we need to run your order: the website address, an optional email, and a record of the order. Payment details stay with PayPal. This site has no ads, no analytics and no tracking cookies."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "1. Who is responsible"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Emancio is a product of The InSite. We decide what data is collected and why, and we are the contact for any question about it: support@theinsite.dev."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "2. What we collect"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "The website address you submit, and the public pages and files it serves. We read them once, politely, to build your folder. An email address, only if you choose to enter one. We use it to notify you when your extraction is ready, send your order confirmation and delivery link, and handle support about that order. Your order record: the website address, the PayPal payment reference, the status of the extraction and timestamps. Technical data: your IP address and basic request details, used to run the service, prevent abuse and verify that a visitor is a person (see Cloudflare Turnstile below). A GitHub authorization, only if you choose GitHub delivery. See section 5."
+          ],
+          "items": [
+            {
+              "label": "The website address you submit",
+              "value": ", and the public pages and files it serves. We read them once, politely, to build your folder."
+            },
+            {
+              "label": "An email address",
+              "value": ", only if you choose to enter one. We use it to notify you when your extraction is ready, send your order confirmation and delivery link, and handle support about that order."
+            },
+            {
+              "label": "Your order record",
+              "value": "the website address, the PayPal payment reference, the status of the extraction and timestamps."
+            },
+            {
+              "label": "Technical data",
+              "value": "your IP address and basic request details, used to run the service, prevent abuse and verify that a visitor is a person (see Cloudflare Turnstile below)."
+            },
+            {
+              "label": "A GitHub authorization",
+              "value": ", only if you choose GitHub delivery. See section 5."
+            }
+          ],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "We do not ask for a password to your website, and we do not collect payment card details."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "3. Why we use it"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "To check your site, extract it, verify the files and deliver the result. To take payment, issue refunds and handle disputes. To send an order receipt and answer support requests. To protect the service from abuse and keep it secure. To meet legal and accounting obligations."
+          ],
+          "items": [
+            {
+              "label": null,
+              "value": "To check your site, extract it, verify the files and deliver the result."
+            },
+            {
+              "label": null,
+              "value": "To take payment, issue refunds and handle disputes."
+            },
+            {
+              "label": null,
+              "value": "To send an order receipt and answer support requests."
+            },
+            {
+              "label": null,
+              "value": "To protect the service from abuse and keep it secure."
+            },
+            {
+              "label": null,
+              "value": "To meet legal and accounting obligations."
+            }
+          ],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "4. Who else handles your data"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "PayPal takes the payment. Your card or PayPal login details are entered with PayPal and never reach us. PayPal tells us the status of the payment and its reference. PayPal's own privacy statement governs what it does with your data. Cloudflare Turnstile is the check on the order form that confirms you are not a bot. It loads from Cloudflare when you open the page and may process your IP address and browser details. Google Cloud hosts the website, the extraction service and our database in the EU (Frankfurt). Resend (EU region) sends transactional order emails (extraction ready, payment confirmation and delivery link) when you provide an email address. GitHub receives your bundle only if you choose GitHub delivery."
+          ],
+          "items": [
+            {
+              "label": "PayPal",
+              "value": "takes the payment. Your card or PayPal login details are entered with PayPal and never reach us. PayPal tells us the status of the payment and its reference. PayPal's own privacy statement governs what it does with your data."
+            },
+            {
+              "label": "Cloudflare Turnstile",
+              "value": "is the check on the order form that confirms you are not a bot. It loads from Cloudflare when you open the page and may process your IP address and browser details."
+            },
+            {
+              "label": "Google Cloud",
+              "value": "hosts the website, the extraction service and our database in the EU (Frankfurt)."
+            },
+            {
+              "label": "Resend",
+              "value": "(EU region) sends transactional order emails (extraction ready, payment confirmation and delivery link) when you provide an email address."
+            },
+            {
+              "label": "GitHub",
+              "value": "receives your bundle only if you choose GitHub delivery."
+            }
+          ],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "We do not sell your data and we do not share it for advertising."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "5. If you choose GitHub delivery"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "You authorize our GitHub App once. We store that authorization encrypted, use it to create one new repository in your account and push your bundle to it, and delete it from our systems when the push finishes. We do not read your other repositories."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "6. Cookies and tracking"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Emancio does not set cookies of its own and has no analytics or advertising scripts. This site's fonts are served from our own domain. PayPal and Cloudflare may set cookies or similar storage when their parts of the order form load, under their own policies."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "7. How long we keep it"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "We keep your order record for as long as we need it to run the service, handle refunds and disputes, answer support requests and meet legal and accounting duties. We keep extracted website content only as long as needed to deliver it to you and to support your order. After that it is deleted."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "8. Your rights"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Depending on where you live, you can ask us to tell you what we hold about you, correct it, delete it, or restrict how we use it, and you can object to some uses. Write to support@theinsite.dev and include the website address or order page link so we can find your order. If you are unhappy with our answer, you may complain to your local data protection authority."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "9. Security"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Extraction runs in an isolated environment with no access to our cloud account. Data is encrypted in transit, and secrets such as GitHub authorizations are encrypted at rest. No system is perfectly secure, and we will tell affected people if a breach puts their data at risk."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "10. Changes"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "If this page changes in a way that matters, the date at the top will change with it."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        }
+      ],
+      "items": [
+        {
+          "label": "The website address you submit",
+          "value": ", and the public pages and files it serves. We read them once, politely, to build your folder."
+        },
+        {
+          "label": "An email address",
+          "value": ", only if you choose to enter one. We use it to notify you when your extraction is ready, send your order confirmation and delivery link, and handle support about that order."
+        },
+        {
+          "label": "Your order record",
+          "value": "the website address, the PayPal payment reference, the status of the extraction and timestamps."
+        },
+        {
+          "label": "Technical data",
+          "value": "your IP address and basic request details, used to run the service, prevent abuse and verify that a visitor is a person (see Cloudflare Turnstile below)."
+        },
+        {
+          "label": "A GitHub authorization",
+          "value": ", only if you choose GitHub delivery. See section 5."
+        },
+        {
+          "label": null,
+          "value": "To check your site, extract it, verify the files and deliver the result."
+        },
+        {
+          "label": null,
+          "value": "To take payment, issue refunds and handle disputes."
+        },
+        {
+          "label": null,
+          "value": "To send an order receipt and answer support requests."
+        },
+        {
+          "label": null,
+          "value": "To protect the service from abuse and keep it secure."
+        },
+        {
+          "label": null,
+          "value": "To meet legal and accounting obligations."
+        },
+        {
+          "label": "PayPal",
+          "value": "takes the payment. Your card or PayPal login details are entered with PayPal and never reach us. PayPal tells us the status of the payment and its reference. PayPal's own privacy statement governs what it does with your data."
+        },
+        {
+          "label": "Cloudflare Turnstile",
+          "value": "is the check on the order form that confirms you are not a bot. It loads from Cloudflare when you open the page and may process your IP address and browser details."
+        },
+        {
+          "label": "Google Cloud",
+          "value": "hosts the website, the extraction service and our database in the EU (Frankfurt)."
+        },
+        {
+          "label": "Resend",
+          "value": "(EU region) sends transactional order emails (extraction ready, payment confirmation and delivery link) when you provide an email address."
+        },
+        {
+          "label": "GitHub",
+          "value": "receives your bundle only if you choose GitHub delivery."
+        }
+      ],
+      "images": [],
+      "actions": [
+        {
+          "type": "link",
+          "label": "support@theinsite.dev",
+          "href": "mailto:support@theinsite.dev",
+          "target": null,
+          "rel": null,
+          "ref": null,
+          "external": true,
+          "unresolved": false
+        }
+      ],
+      "rating": "high"
+    },
+    {
+      "category": "feature_section",
+      "section_id": "section:406904ec6bb8e1b4",
+      "page_slug": "refund-html",
+      "property_slug": null,
+      "headings": [
+        "Refunds",
+        "1. Pay only after extraction",
+        "2. If an extraction can't complete",
+        "3. If the bundle isn't what we described",
+        "4. What isn't refundable",
+        "5. How refunds work when issued",
+        "6. Disputes",
+        "7. Your rights",
+        "8. Contact"
+      ],
+      "texts": [
+        "The short version. You don't pay until your extraction is complete and verified. We extract your site first, show you the exact counts we captured, and only then ask for payment to unlock delivery. 1. Pay only after extraction We don't charge a cent until we know our system handled your content with impeccable results. When you submit your website, we run the extraction and verify the bundle first. Nothing is billed upfront. Once your bundle is verified, we send you a summary of what we extracted (page count, image count, and total items). You only pay through PayPal if you choose to unlock the download or GitHub delivery. 2. If an extraction can't complete If your website blocks the crawl, becomes unreachable, or cannot be cleanly extracted, we let you know and no payment is ever taken. There is nothing to refund because you were never charged. 3. If the bundle isn't what we described We deliver a folder with site-content.json, assets/, PROMPTS.md and README.md, containing what we could read from your public pages. If the delivered bundle is missing those parts, is corrupted, or clearly does not match the site you submitted, write to support@theinsite.dev with your order page link. We will look at it and, where the bundle does not match what this site describes, we will refund you. 4. What isn't refundable Content we could not read because it sits behind a login, a paywall, or is hidden from crawlers. We state this limit up front, and the Terms explain it. Orders for a site you had no right to copy. A change of mind after a complete, verified bundle has been delivered to you. 5. How refunds work when issued If we approve a refund under Section 3, we issue it immediately through PayPal. After that, the time it takes to reach you depends on PayPal and your bank, and is usually a few days at most. If you don't see it, write to us and we will trace it. 6. Disputes You can open a dispute through PayPal at any time they allow it. We would rather fix a problem directly, so please contact us first. If PayPal rules for you, the refund is processed through PayPal as usual. 7. Your rights This page is in addition to any rights you have by law, which we do not limit. 8. Contact Refund questions: support@theinsite.dev. Please include your order page link or website address."
+      ],
+      "blocks": [
+        {
+          "headings": [
+            "Refunds"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "The short version. You don't pay until your extraction is complete and verified. We extract your site first, show you the exact counts we captured, and only then ask for payment to unlock delivery."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "1. Pay only after extraction"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "We don't charge a cent until we know our system handled your content with impeccable results. When you submit your website, we run the extraction and verify the bundle first. Nothing is billed upfront."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Once your bundle is verified, we send you a summary of what we extracted (page count, image count, and total items). You only pay through PayPal if you choose to unlock the download or GitHub delivery."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "2. If an extraction can't complete"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "If your website blocks the crawl, becomes unreachable, or cannot be cleanly extracted, we let you know and no payment is ever taken. There is nothing to refund because you were never charged."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "3. If the bundle isn't what we described"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "We deliver a folder with site-content.json, assets/, PROMPTS.md and README.md, containing what we could read from your public pages. If the delivered bundle is missing those parts, is corrupted, or clearly does not match the site you submitted, write to support@theinsite.dev with your order page link. We will look at it and, where the bundle does not match what this site describes, we will refund you."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "4. What isn't refundable"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Content we could not read because it sits behind a login, a paywall, or is hidden from crawlers. We state this limit up front, and the Terms explain it. Orders for a site you had no right to copy. A change of mind after a complete, verified bundle has been delivered to you."
+          ],
+          "items": [
+            {
+              "label": null,
+              "value": "Content we could not read because it sits behind a login, a paywall, or is hidden from crawlers. We state this limit up front, and the Terms explain it."
+            },
+            {
+              "label": null,
+              "value": "Orders for a site you had no right to copy."
+            },
+            {
+              "label": null,
+              "value": "A change of mind after a complete, verified bundle has been delivered to you."
+            }
+          ],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "5. How refunds work when issued"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "If we approve a refund under Section 3, we issue it immediately through PayPal. After that, the time it takes to reach you depends on PayPal and your bank, and is usually a few days at most. If you don't see it, write to us and we will trace it."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "6. Disputes"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "You can open a dispute through PayPal at any time they allow it. We would rather fix a problem directly, so please contact us first. If PayPal rules for you, the refund is processed through PayPal as usual."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "7. Your rights"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "This page is in addition to any rights you have by law, which we do not limit."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "8. Contact"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Refund questions: support@theinsite.dev. Please include your order page link or website address."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        }
+      ],
+      "items": [
+        {
+          "label": null,
+          "value": "Content we could not read because it sits behind a login, a paywall, or is hidden from crawlers. We state this limit up front, and the Terms explain it."
+        },
+        {
+          "label": null,
+          "value": "Orders for a site you had no right to copy."
+        },
+        {
+          "label": null,
+          "value": "A change of mind after a complete, verified bundle has been delivered to you."
+        }
+      ],
+      "images": [],
+      "actions": [
+        {
+          "type": "link",
+          "label": "support@theinsite.dev",
+          "href": "mailto:support@theinsite.dev",
+          "target": null,
+          "rel": null,
+          "ref": null,
+          "external": true,
+          "unresolved": false
+        },
+        {
+          "type": "link",
+          "label": "Terms",
+          "target": null,
+          "rel": null,
+          "ref": {
+            "type": "content_page",
+            "slug": "terms-html"
+          },
+          "external": false,
+          "unresolved": false,
+          "source_href": "https://emanc.io/terms.html"
+        }
+      ],
+      "rating": "high"
+    },
+    {
+      "category": "feature_section",
+      "section_id": "section:6db08d6b08e1a22e",
+      "page_slug": "terms-html",
+      "property_slug": null,
+      "headings": [
+        "Terms of Service",
+        "1. Who we are",
+        "2. What the service does",
+        "3. Your promise about the site",
+        "4. How we read websites",
+        "5. Eligibility check and extraction",
+        "6. Price and payment",
+        "7. Delivery",
+        "8. Refunds",
+        "9. What you may not do",
+        "10. Ownership",
+        "11. No guarantee of completeness",
+        "12. Liability",
+        "13. Changes",
+        "14. Contact"
+      ],
+      "texts": [
+        "The short version. You submit your website address. We check it, extract the public pages, verify every file, and show you what we captured before you pay. If you choose to unlock delivery, you pay once ($149 USD) and receive the result as a download or as a new GitHub repository. You confirm you have the right to do this. 1. Who we are Emancio is a product of The InSite (\"we\", \"us\"). You can reach us at support@theinsite.dev or through theinsite.dev. By starting an order you agree to these terms. 2. What the service does Emancio reads the publicly available pages of the website address you give us and extracts what it can read: page content, structured data and the images and files those pages reference. We verify each file first; once extraction succeeds, you can unlock the result for a one-time payment and receive it as: a downloadable .zip folder, or at your choice, a new GitHub repository created in your account. The folder contains site-content.json (plus per-language files and locals-manifest.json for multilingual sites), an assets/ directory, a PROMPTS.md guide for AI site builders and a README.md. The service extracts content. It does not build, host or redesign a website. 3. Your promise about the site When you submit a website address you confirm that the site is yours, or that you have the right to have its content extracted and to receive a copy of it. Do not use Emancio on a site you have no right to copy. You are responsible for what you do with the content afterwards, including any rights held by third parties in text, images and files on the site. 4. How we read websites We read a website the way a visitor's browser does. We read the site's robots.txt first. If it asks us not to crawl, we don't, and the order cannot proceed. We only extract public pages. We do not log in, and anything behind a login or paywall is out of reach. Requests are paced so that the crawl is gentle on the site's server. 5. Eligibility check and extraction Before any payment is requested, you enter your website address and we check that the site can be reached and crawled, then extract and verify the bundle. If the site cannot be cleanly extracted, we let you know and no payment is taken. Some orders pause briefly for manual review (usually within one business day, at no charge) before unlocking checkout. Even after a site passes extraction, content hidden behind a login or produced in ways a crawler cannot see will not be captured. 6. Price and payment The price is $149 USD (less any valid promo discount shown at checkout) and is displayed before you pay. You are only asked to pay after your extraction is complete and verified. It is a single payment with no subscription and no account. Payment is taken through PayPal. We never see your card or PayPal login details. 7. Delivery Once payment is confirmed, your order page unlocks your verified bundle for download and optional GitHub delivery. If you choose GitHub delivery you grant our GitHub App permission to create a new repository in your account and push the bundle to it. We use that permission for this one push. How we handle it is described in the Privacy page. 8. Refunds Because you only pay after your extraction is complete and verified, you are never charged for an extraction that fails. If a delivered bundle is corrupted, missing its core files, or clearly does not match the site you submitted, we will refund your payment through PayPal. The full details are on the Refunds page. 9. What you may not do Use the service on a site you have no right to copy. Submit addresses for the purpose of attacking, overloading or probing a website or its owner. Try to bypass our eligibility check, our bot protection or any limit on the service. Use the service in a way that breaks the law. We may refuse or cancel an order that breaks these rules. If payment was already taken for a cancelled order, we refund it. 10. Ownership The content of your website stays yours, or its original owner's. Emancio claims no rights in it. You give us permission to read, process and temporarily store it for the sole purpose of producing your bundle and handling your order. The Emancio name, the site and the software behind the service belong to us. 11. No guarantee of completeness We extract what we can read, and we do not invent content. We do not promise that every page, image or file on a site will be captured, because some content cannot be reached by a crawler. The delivered folder is a faithful copy of what we read. It is not an archive for legal or compliance purposes, and you should keep your own backups. 12. Liability The service is provided as it is described on this site. To the extent the law allows, we are not liable for indirect or consequential losses, such as lost profits or lost business, arising from your use of the service. Our total liability for any claim relating to an order is limited to the amount you paid for that order. Nothing in these terms limits liability that cannot be limited by law, and nothing here takes away rights you have as a consumer under the law that applies to you. 13. Changes We may update these terms. The version that applies to an order is the one shown on this page when you place it. The date at the top shows when the page last changed. 14. Contact Questions about these terms or an order: support@theinsite.dev."
+      ],
+      "blocks": [
+        {
+          "headings": [
+            "Terms of Service"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "The short version. You submit your website address. We check it, extract the public pages, verify every file, and show you what we captured before you pay. If you choose to unlock delivery, you pay once ($149 USD) and receive the result as a download or as a new GitHub repository. You confirm you have the right to do this."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "1. Who we are"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Emancio is a product of The InSite (\"we\", \"us\"). You can reach us at support@theinsite.dev or through theinsite.dev. By starting an order you agree to these terms."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "2. What the service does"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Emancio reads the publicly available pages of the website address you give us and extracts what it can read: page content, structured data and the images and files those pages reference. We verify each file first; once extraction succeeds, you can unlock the result for a one-time payment and receive it as:"
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "a downloadable .zip folder, or at your choice, a new GitHub repository created in your account."
+          ],
+          "items": [
+            {
+              "label": null,
+              "value": "a downloadable .zip folder, or"
+            },
+            {
+              "label": null,
+              "value": "at your choice, a new GitHub repository created in your account."
+            }
+          ],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "The folder contains site-content.json (plus per-language files and locals-manifest.json for multilingual sites), an assets/ directory, a PROMPTS.md guide for AI site builders and a README.md. The service extracts content. It does not build, host or redesign a website."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "3. Your promise about the site"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "When you submit a website address you confirm that the site is yours, or that you have the right to have its content extracted and to receive a copy of it. Do not use Emancio on a site you have no right to copy. You are responsible for what you do with the content afterwards, including any rights held by third parties in text, images and files on the site."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "4. How we read websites"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "We read a website the way a visitor's browser does. We read the site's robots.txt first. If it asks us not to crawl, we don't, and the order cannot proceed. We only extract public pages. We do not log in, and anything behind a login or paywall is out of reach. Requests are paced so that the crawl is gentle on the site's server."
+          ],
+          "items": [
+            {
+              "label": null,
+              "value": "We read a website the way a visitor's browser does."
+            },
+            {
+              "label": null,
+              "value": "We read the site's robots.txt first. If it asks us not to crawl, we don't, and the order cannot proceed."
+            },
+            {
+              "label": null,
+              "value": "We only extract public pages. We do not log in, and anything behind a login or paywall is out of reach."
+            },
+            {
+              "label": null,
+              "value": "Requests are paced so that the crawl is gentle on the site's server."
+            }
+          ],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "5. Eligibility check and extraction"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Before any payment is requested, you enter your website address and we check that the site can be reached and crawled, then extract and verify the bundle. If the site cannot be cleanly extracted, we let you know and no payment is taken. Some orders pause briefly for manual review (usually within one business day, at no charge) before unlocking checkout. Even after a site passes extraction, content hidden behind a login or produced in ways a crawler cannot see will not be captured."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "6. Price and payment"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "The price is $149 USD (less any valid promo discount shown at checkout) and is displayed before you pay. You are only asked to pay after your extraction is complete and verified. It is a single payment with no subscription and no account. Payment is taken through PayPal. We never see your card or PayPal login details."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "7. Delivery"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Once payment is confirmed, your order page unlocks your verified bundle for download and optional GitHub delivery. If you choose GitHub delivery you grant our GitHub App permission to create a new repository in your account and push the bundle to it. We use that permission for this one push. How we handle it is described in the Privacy page."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "8. Refunds"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Because you only pay after your extraction is complete and verified, you are never charged for an extraction that fails. If a delivered bundle is corrupted, missing its core files, or clearly does not match the site you submitted, we will refund your payment through PayPal. The full details are on the Refunds page."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "9. What you may not do"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Use the service on a site you have no right to copy. Submit addresses for the purpose of attacking, overloading or probing a website or its owner. Try to bypass our eligibility check, our bot protection or any limit on the service. Use the service in a way that breaks the law."
+          ],
+          "items": [
+            {
+              "label": null,
+              "value": "Use the service on a site you have no right to copy."
+            },
+            {
+              "label": null,
+              "value": "Submit addresses for the purpose of attacking, overloading or probing a website or its owner."
+            },
+            {
+              "label": null,
+              "value": "Try to bypass our eligibility check, our bot protection or any limit on the service."
+            },
+            {
+              "label": null,
+              "value": "Use the service in a way that breaks the law."
+            }
+          ],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "We may refuse or cancel an order that breaks these rules. If payment was already taken for a cancelled order, we refund it."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "10. Ownership"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "The content of your website stays yours, or its original owner's. Emancio claims no rights in it. You give us permission to read, process and temporarily store it for the sole purpose of producing your bundle and handling your order. The Emancio name, the site and the software behind the service belong to us."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "11. No guarantee of completeness"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "We extract what we can read, and we do not invent content. We do not promise that every page, image or file on a site will be captured, because some content cannot be reached by a crawler. The delivered folder is a faithful copy of what we read. It is not an archive for legal or compliance purposes, and you should keep your own backups."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "12. Liability"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "The service is provided as it is described on this site. To the extent the law allows, we are not liable for indirect or consequential losses, such as lost profits or lost business, arising from your use of the service. Our total liability for any claim relating to an order is limited to the amount you paid for that order. Nothing in these terms limits liability that cannot be limited by law, and nothing here takes away rights you have as a consumer under the law that applies to you."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "13. Changes"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "We may update these terms. The version that applies to an order is the one shown on this page when you place it. The date at the top shows when the page last changed."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [
+            "14. Contact"
+          ],
+          "texts": [],
+          "items": [],
+          "images": [],
+          "href": null
+        },
+        {
+          "headings": [],
+          "texts": [
+            "Questions about these terms or an order: support@theinsite.dev."
+          ],
+          "items": [],
+          "images": [],
+          "href": null
+        }
+      ],
+      "items": [
+        {
+          "label": null,
+          "value": "a downloadable .zip folder, or"
+        },
+        {
+          "label": null,
+          "value": "at your choice, a new GitHub repository created in your account."
+        },
+        {
+          "label": null,
+          "value": "We read a website the way a visitor's browser does."
+        },
+        {
+          "label": null,
+          "value": "We read the site's robots.txt first. If it asks us not to crawl, we don't, and the order cannot proceed."
+        },
+        {
+          "label": null,
+          "value": "We only extract public pages. We do not log in, and anything behind a login or paywall is out of reach."
+        },
+        {
+          "label": null,
+          "value": "Requests are paced so that the crawl is gentle on the site's server."
+        },
+        {
+          "label": null,
+          "value": "Use the service on a site you have no right to copy."
+        },
+        {
+          "label": null,
+          "value": "Submit addresses for the purpose of attacking, overloading or probing a website or its owner."
+        },
+        {
+          "label": null,
+          "value": "Try to bypass our eligibility check, our bot protection or any limit on the service."
+        },
+        {
+          "label": null,
+          "value": "Use the service in a way that breaks the law."
+        }
+      ],
+      "images": [],
+      "actions": [
+        {
+          "type": "link",
+          "label": "support@theinsite.dev",
+          "href": "mailto:support@theinsite.dev",
+          "target": null,
+          "rel": null,
+          "ref": null,
+          "external": true,
+          "unresolved": false
+        },
+        {
+          "type": "link",
+          "label": "theinsite.dev",
+          "href": "https://theinsite.dev/",
+          "target": null,
+          "rel": null,
+          "ref": null,
+          "external": true,
+          "unresolved": false
+        },
+        {
+          "type": "link",
+          "label": "Privacy",
+          "target": null,
+          "rel": null,
+          "ref": {
+            "type": "content_page",
+            "slug": "privacy-html"
+          },
+          "external": false,
+          "unresolved": false,
+          "source_href": "https://emanc.io/privacy.html"
+        },
+        {
+          "type": "link",
+          "label": "Refunds",
+          "target": null,
+          "rel": null,
+          "ref": {
+            "type": "content_page",
+            "slug": "refund-html"
+          },
+          "external": false,
+          "unresolved": false,
+          "source_href": "https://emanc.io/refund.html"
+        }
+      ],
+      "rating": "high"
+    }
+  ],
+  "sitewide_blocks": [
+    {
+      "id": "site.repeated_block_candidate:abb50d3c3fcc",
+      "headings": [],
+      "texts": [
+        "LEGAL"
+      ],
+      "actions": [],
+      "images": [],
+      "page_count": 3,
+      "page_share": 0.6
+    },
+    {
+      "id": "site.repeated_block_candidate:77c7f15434bb",
+      "headings": [],
+      "texts": [
+        "LAST UPDATED 4 DECEMBER 2026"
+      ],
+      "actions": [],
+      "images": [],
+      "page_count": 3,
+      "page_share": 0.6
+    }
+  ],
+  "content_pages": [
+    {
+      "slug": "index-html",
+      "title": "Emancio | Your Site's content, packed & ready to move",
+      "title_source": "document_title",
+      "published_date": null,
+      "modified_date": null
+    },
+    {
+      "slug": "privacy-html",
+      "title": "Privacy",
+      "title_source": "h1",
+      "published_date": null,
+      "modified_date": null
+    },
+    {
+      "slug": "refund-html",
+      "title": "Refunds",
+      "title_source": "h1",
+      "published_date": null,
+      "modified_date": null
+    },
+    {
+      "slug": "terms-html",
+      "title": "Terms of Service",
+      "title_source": "h1",
+      "published_date": null,
+      "modified_date": null
+    }
+  ],
+  "policies": [],
+  "seo": {
+    "title": "Emancio | Your Site's content, packed & ready to move",
+    "meta_title": "Emancio | Your Site's content, packed & ready to move",
+    "description": "Emancio gracefully packs your existing content, while protecting your own voice, and delivers it to you. Now you are free to take it anywhere.",
+    "keywords": [
+      "Emancio"
+    ],
+    "source_canonical_url": "https://emanc.io/",
+    "robots": "",
+    "open_graph": {
+      "type": "website",
+      "image": "./assets/0f0b2aaa3a8a-ea262211.png",
+      "title": "Emancio | Your Site's content, packed & ready to move",
+      "image_alt": "Emancio: Your Site's content, packed & ready to move",
+      "site_name": "Emancio",
+      "description": "Emancio gracefully packs your existing content, while protecting your own voice, and delivers it to you. Now you are free to take it anywhere.",
+      "image_width": "1200",
+      "image_height": "630"
+    },
+    "twitter": {
+      "card": "summary_large_image"
+    },
+    "article": {},
+    "alternates": [],
+    "structured_data": [
+      {
+        "name": "Emancio website export",
+        "@type": "Product",
+        "brand": {
+          "name": "Emancio",
+          "@type": "Brand"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "149.00",
+          "availability": "https://schema.org/InStock",
+          "priceCurrency": "USD"
+        },
+        "@context": "https://schema.org",
+        "description": "Emancio gracefully packs your existing content, while protecting your own voice, and delivers it to you. Now you are free to take it anywhere."
+      },
+      {
+        "@id": "https://theinsite.dev/#organization",
+        "url": "https://theinsite.dev",
+        "name": "The InSite",
+        "@type": "Organization",
+        "email": "support@theinsite.dev",
+        "@context": "https://schema.org",
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "email": "support@theinsite.dev",
+            "contactType": "customer support"
+          }
+        ]
+      },
+      {
+        "name": "Emancio",
+        "@type": "WebSite",
+        "@context": "https://schema.org",
+        "publisher": {
+          "@id": "https://theinsite.dev/#organization"
+        },
+        "description": "Emancio gracefully packs your existing content, while protecting your own voice, and delivers it to you. Now you are free to take it anywhere."
+      },
+      {
+        "name": "Four stops, one pass: how Emancio extracts your website",
+        "step": [
+          {
+            "name": "Tell us your site",
+            "text": "Enter your URL and email. We check robots.txt (unless you waive it with full authorization) and start extracting for free.",
+            "@type": "HowToStep",
+            "position": 1
+          },
+          {
+            "name": "Extracted in a sealed box",
+            "text": "An isolated crawler with zero cloud permissions reads your public pages, paced and respectful, and verifies every file. Any edge case gets a 1-business-day human check at $0.",
+            "@type": "HowToStep",
+            "position": 2
+          },
+          {
+            "name": "Review stats, pay $149",
+            "text": "We email you what we extracted (pages, images, total items). Pay $149 once to unlock, or pay $0 if your site cannot be extracted.",
+            "@type": "HowToStep",
+            "position": 3
+          },
+          {
+            "name": "Download, or get a repo",
+            "text": "Your verified .zip or new GitHub repository is already packed and delivered the moment you pay.",
+            "@type": "HowToStep",
+            "position": 4
+          }
+        ],
+        "@type": "HowTo",
+        "@context": "https://schema.org",
+        "totalTime": "PT5M",
+        "description": "Start a free extraction, verify every page and image, then pay $149 once to unlock your .zip bundle or GitHub repository."
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "Do you need my login?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "No. We view everything that is public, the way any visitor's browser does. If a page is only visible behind a login, we can't see it either.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Which sites does this work for?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Most public sites. Start a free extraction first: we crawl and verify your content before you ever pay a cent.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you use AI to rewrite my site, or train models on my content?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "No. We don't use AI to rewrite your content, and we don't collect your data to train any models, since we don't have any models. Everything is extracted verbatim as it appears on your public site.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Why should I use Emancio and not Claude or other LLM?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Because we use zero AI for the extraction, you can be sure your content is kept. No rewriting, no hallucinations. We help you preserve your well-thought and cultivated brand voice and human tone. Moreover, you don't have to verify it, or keep the AI in check as it works. You save time, sessions and tokens, and get ALL of your content, as it is, in a few minutes.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What exactly is in the JSON?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Structured content per page: the business's details, sections and their text, events, blog posts, room or menu listings, per language when your site has several. If we could read it, it's in there; nothing is invented.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What about my images?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Every image and downloadable file your pages reference is collected, saved once without duplicate copies, and verified in assets/ under stable names.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "If duplicate images are saved only once, how do we know where each image belongs?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Every unique image is stored once in assets/ under a stable filename, and every page's JSON references that exact file path wherever the image appears on your site. Nothing is lost. Your builder or agent sees every place an image is used without carrying redundant copies and clogging your storage.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How does the GitHub option work?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "You authorize our GitHub App once and choose \"All repositories\" when asked. We create a new repository in your account and push the bundle.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do I use this with Lovable, Bolt, v0, Cursor, Claude, or MCP?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Your bundle includes PROMPTS.md alongside site-content.json and assets/. Drop the folder into Lovable, Bolt, v0, Replit, Cursor, Claude Code, Codex, or any MCP-enabled builder's agent. It should read your exact copy and image paths and rebuild without guessing.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Which platforms does Emancio work with?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Any public website, including sites built on Wix, Squarespace, Webflow, WordPress, Shopify, Framer, GoDaddy, or custom stacks. Start a free extraction above; you only pay after your bundle is verified.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Are page titles, meta descriptions, alt text, and URLs preserved? I am concerned about protecting my SEO and Metadata",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Page titles, meta descriptions, Open Graph tags, image alt text, and URL paths are preserved in site-content.json so your search structure stays intact when you rebuild.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What if my site uses JavaScript or dynamic content?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We collect content from all pages, the way a real visitor does in a website. We capture JavaScript, items that load slowly, we even capture things you didn't know are there because they were kept out of view.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "My site has content in more than one language, how do you collect it?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We detect each language version via URL prefixes (such as /en/ or /es/), hreflang links, and page lang attributes, then crawl and store each language separately in site-content.json. Where your site links equivalent pages across languages, we pair them together in the output so every translation stays mapped to its counterpart.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Will this affect my live website, and do I own the exported files?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Your live site stays untouched, and our crawler paces its requests carefully. Once delivered, you own 100% of the files and can host them anywhere: GitHub Pages, Cloudflare Pages, Vercel, Netlify, or your own server.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How long does extraction take, and can I re-run it later?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Most sites finish in a few minutes depending on page count. Each $149 order is a one-time snapshot of your site as it stands; you can run a fresh export anytime.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What if it doesn't work?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "You pay nothing. We extract and verify your bundle before asking for payment. If our system cannot handle your site, you are never charged. See the refund policy.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "I have more questions, how can I reach you?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Email us anytime at support@theinsite.dev and we'll get right back to you.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      }
+    ],
+    "headings": [],
+    "og_image": "./assets/0f0b2aaa3a8a-ea262211.png"
+  },
+  "i18n": {
+    "default_locale": "en",
+    "available_locales": [
+      "en"
+    ],
+    "fallback_locale": "en"
+  },
+  "locale": "en"
+}
